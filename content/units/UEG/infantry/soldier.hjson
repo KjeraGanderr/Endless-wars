@@ -1,5 +1,6 @@
 type: mech
 health: 200
+name: "UEFD Soldier"
 description: "The most basic of UEG units. Fragile, but fast and far from innofensive. Always travels in groups, and can cause serious trouble if you underestimate them. Use AoE weapons like Mace to deal with them."            
 details: "You want a piece of me boy?"
 flying: false
