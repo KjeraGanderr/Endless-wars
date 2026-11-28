@@ -1,5 +1,5 @@
 type: mech
-health: 75
+health: 200
 description: "The most basic of UEG units. Fragile, but fast and far from innofensive. Always travels in groups, and can cause serious trouble if you underestimate them. Use AoE weapons like Mace to deal with them."            
 details: "You want a piece of me boy?"
 flying: false
@@ -7,18 +7,18 @@ speed: 1
 rotateSpeed: 4
 armor: 0
 hitSize: 7
-itemCapacity: 0
+itemCapacity: 10
+outlineColor: "292939"
 parts: [
   {
     type: RegionPart
     suffix: "-head"
-    layer: 100
-    layerOffset: 0
+    layerOffset: 2
     x: 0
     y: 0
     under: false
     drawRegion: true
-    outline: false
+    outline: true
   }
 ]
 weapons: [
@@ -26,7 +26,7 @@ weapons: [
     name: soldier-gun
     x: -2
     y: 1
-    recoil: 0
+    recoil: 1
     reload: 39
     mirror: false
     shootY: 3
@@ -35,7 +35,7 @@ weapons: [
     rotationLimit: 110
     rotateSpeed: 80
     baseRotation: -60
-    top: false
+    layerOffset: 1
     shoot: {
       shots: 4
       shotDelay: 1.25
