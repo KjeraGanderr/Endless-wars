@@ -3,7 +3,7 @@ health: 200
 description: "The most basic of UEG units. Fragile, but fast and far from innofensive. Always travels in groups, and can cause serious trouble if you underestimate them. Use AoE weapons like Mace to deal with them."            
 details: "You want a piece of me boy?"
 flying: false
-speed: 1
+speed: 1.1
 rotateSpeed: 4
 armor: 0
 hitSize: 7
@@ -23,7 +23,7 @@ parts: [
 ]
 weapons: [
   {
-    name: soldier-gun
+    name: "assault-rifle"
     x: -2
     y: 1
     recoil: 1
@@ -44,7 +44,7 @@ weapons: [
       type: BasicBulletType
       sprite: bullet
       speed: 3.2
-      damage: 3
+      damage: 5
       lifetime: 40
       width: 3
       height: 5
