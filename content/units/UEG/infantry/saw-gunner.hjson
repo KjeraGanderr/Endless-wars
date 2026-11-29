@@ -56,7 +56,6 @@ weapons: [
       smokeEffect: shootSmallSmoke
       hitEffect: hitBulletSmall
       despawnEffect: hitBulletSmall
-    }
   }
 ]
 research: barracks
