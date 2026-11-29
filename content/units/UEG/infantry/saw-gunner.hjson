@@ -38,7 +38,6 @@ weapons: [
     rotateSpeed: 80
     baseRotation: -60
     layerOffset: 1
-    }
     bullet: {
       type: BasicBulletType
       sprite: bullet
@@ -57,5 +56,6 @@ weapons: [
       hitEffect: hitBulletSmall
       despawnEffect: hitBulletSmall
   }
+ }
 ]
 research: barracks
