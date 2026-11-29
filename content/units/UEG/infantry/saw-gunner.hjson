@@ -28,7 +28,7 @@ weapons: [
     x: -2
     y: 1
     recoil: 1
-    reload: 28
+    reload: 11
     mirror: false
     shootY: 3
     shootSound: shoot
