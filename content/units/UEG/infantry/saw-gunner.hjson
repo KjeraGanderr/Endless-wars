@@ -1,0 +1,62 @@
+type: mech
+health: 220
+name: "UEFD SAW Gunner"
+description: "An UEFD squadron member that carries a Light Machine Gun. Provides higher firepower in exchange for a minor individual speed."
+details: "It costs 400,000 dollars to fire this weapon; for TWELVE SECONDS."
+flying: false
+speed: 0.95
+rotateSpeed: 3.5
+armor: 1
+hitSize: 7
+itemCapacity: 10
+outlineColor: "292939"
+parts: [
+  {
+    type: RegionPart
+    suffix: "-head"
+    layerOffset: 2
+    x: 0
+    y: 0
+    under: false
+    drawRegion: true
+    outline: true
+  }
+]
+weapons: [
+  {
+    name: "lmg"
+    x: -2
+    y: 1
+    recoil: 1
+    reload: 28
+    mirror: false
+    shootY: 3
+    shootSound: shoot
+    shootCone: 5
+    rotate: true
+    rotationLimit: 110
+    rotateSpeed: 80
+    baseRotation: -60
+    layerOffset: 1
+    }
+    bullet: {
+      type: BasicBulletType
+      sprite: bullet
+      speed: 3.2
+      damage: 5
+      lifetime: 50
+      width: 3
+      height: 5
+      backColor: B8A58A
+      frontColor: F3E5C8
+      hitColor: F3E5C8
+      collidesTeam: false
+      knockback: 0
+      shootEffect: shootSmall
+      smokeEffect: shootSmallSmoke
+      hitEffect: hitBulletSmall
+      despawnEffect: hitBulletSmall
+    }
+  }
+]
+research: barracks
