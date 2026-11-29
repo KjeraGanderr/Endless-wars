@@ -69,6 +69,16 @@ function setUnitWeaponDamageByIndex(unit, index, damage) {
     setBulletDamage(unit.weapons.get(index), damage);
 }
 
+function setUnitWeaponSplashDamage(unit, damage) {
+    if (unit == null || unit.weapons == null) return;
+
+    unit.weapons.each(weapon => {
+        if (weapon == null || weapon.bullet == null) return;
+
+        weapon.bullet.splashDamage = damage;
+    });
+}
+
 // --- Mech tree ---
 
 setUnitWeaponDamage(UnitTypes.dagger, 15.0);
