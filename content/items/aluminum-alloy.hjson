@@ -1,0 +1,7 @@
+type: material
+name: "Aluminum Alloy"
+description: "A lightweight metallic alloy used in machinery, transport structures and advanced construction."
+color: "b8c0c5"
+hardness: 3
+cost: 1.2
+alwaysUnlocked: false

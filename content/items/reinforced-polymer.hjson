@@ -1,0 +1,7 @@
+type: material
+name: "Reinforced Polymer"
+description: "A durable synthetic material used in lightweight industrial structures and components."
+color: "777d72"
+hardness: 3
+cost: 1.4
+alwaysUnlocked: false

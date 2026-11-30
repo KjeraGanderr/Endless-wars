@@ -1,0 +1,7 @@
+type: material
+name: "Carbon Fiber"
+description: "A lightweight composite material used in advanced structures and specialized components."
+color: "343b43"
+hardness: 3
+cost: 1.5
+alwaysUnlocked: false

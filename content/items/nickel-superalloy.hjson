@@ -1,0 +1,7 @@
+type: material
+name: "Nickel Superalloy"
+description: "A high-performance metallic alloy used in demanding industrial and structural applications."
+color: "a5a9a4"
+hardness: 4
+cost: 1.7
+alwaysUnlocked: false
