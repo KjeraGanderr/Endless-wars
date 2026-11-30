@@ -1,5 +1,5 @@
 type: OreBlock
-item: bauxite
+itemDrop: bauxite
 oreDefault: false
 oreThreshold: 0.83
 oreScale: 24
