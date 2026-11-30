@@ -1,0 +1,71 @@
+name: "Advanced Composites Plant"
+description: "A specialized manufacturing facility for lightweight carbon composites and reinforced polymers. Select a recipe to change its production line."
+type: MultiCrafter
+size: 5
+health: 2600
+itemCapacity: 120
+liquidCapacity: 40
+autoSelectRecipe: false
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRecipe
+        }
+        {
+            type: DrawDefault
+        }
+    ]
+}
+
+jsonRecipes: [
+    {
+        name: carbon-fiber
+        localizedName: "Carbon Fiber"
+        weight: 1.0
+        craftTime: 300
+        input: {
+            items: ["graphite/4", "silicon/2"]
+            power: 0.14
+        }
+        output: {
+            items: ["carbon-fiber/2"]
+        }
+        alwaysUnlocked: true
+    }
+    {
+        name: reinforced-polymer
+        localizedName: "Reinforced Polymer"
+        weight: 1.0
+        craftTime: 300
+        input: {
+            items: ["silicon/2", "titanium/1"]
+            liquids: ["oil/0.08"]
+            power: 0.12
+        }
+        output: {
+            items: ["reinforced-polymer/2"]
+        }
+        alwaysUnlocked: true
+    }
+]
+
+requirements: [
+    "iron/240"
+    "copper/150"
+    "lead/120"
+    "silicon/200"
+    "graphite/180"
+    "titanium/100"
+    "nickel/60"
+]
+category: crafting
+research: {
+    parent: silicon-smelter
+    requirements: [
+        "graphite/400"
+        "silicon/300"
+        "titanium/250"
+    ]
+}

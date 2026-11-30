@@ -1,0 +1,70 @@
+name: "Heavy Metallurgy Complex"
+description: "A large industrial facility capable of producing specialized tungsten and nickel-based materials. Select a recipe to change its production line."
+type: MultiCrafter
+size: 5
+health: 3000
+itemCapacity: 120
+autoSelectRecipe: false
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRecipe
+        }
+        {
+            type: DrawDefault
+        }
+    ]
+}
+
+jsonRecipes: [
+    {
+        name: tungsten-carbide
+        localizedName: "Tungsten Carbide"
+        weight: 1.0
+        craftTime: 300
+        input: {
+            items: ["tungsten/4", "graphite/3"]
+            power: 0.12
+        }
+        output: {
+            items: ["tungsten-carbide/2"]
+        }
+        alwaysUnlocked: true
+    }
+    {
+        name: nickel-superalloy
+        localizedName: "Nickel Superalloy"
+        weight: 1.0
+        craftTime: 360
+        input: {
+            items: ["nickel/3", "chromium/2", "cobalt/1", "titanium/1"]
+            power: 0.18
+        }
+        output: {
+            items: ["nickel-superalloy/2"]
+        }
+        alwaysUnlocked: true
+    }
+]
+
+requirements: [
+    "iron/280"
+    "tungsten/200"
+    "nickel/120"
+    "chromium/100"
+    "silicon/180"
+    "titanium/150"
+    "graphite/100"
+]
+category: crafting
+research: {
+    parent: surge-smelter
+    requirements: [
+        "tungsten/400"
+        "nickel/300"
+        "chromium/250"
+        "cobalt/150"
+    ]
+}

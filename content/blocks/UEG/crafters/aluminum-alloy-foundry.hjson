@@ -1,0 +1,54 @@
+name: "Aluminum Alloy Foundry"
+description: "An industrial foundry that converts bauxite into lightweight aluminum alloy for advanced construction."
+type: MultiCrafter
+size: 4
+health: 1800
+itemCapacity: 80
+autoSelectRecipe: false
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRecipe
+        }
+        {
+            type: DrawDefault
+        }
+    ]
+}
+
+jsonRecipes: [
+    {
+        name: aluminum-alloy
+        localizedName: "Aluminum Alloy"
+        weight: 1.0
+        craftTime: 240
+        input: {
+            items: ["bauxite/4", "silicon/1", "copper/1"]
+            power: 0.08
+        }
+        output: {
+            items: ["aluminum-alloy/3"]
+        }
+        alwaysUnlocked: true
+    }
+]
+
+requirements: [
+    "iron/120"
+    "copper/180"
+    "lead/80"
+    "bauxite/120"
+    "silicon/100"
+    "graphite/60"
+]
+category: crafting
+research: {
+    parent: silicon-smelter
+    requirements: [
+        "bauxite/200"
+        "copper/200"
+        "silicon/150"
+    ]
+}
