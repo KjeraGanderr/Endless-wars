@@ -1,5 +1,5 @@
 type: OreBlock
-item: nickel
+itemDrop: nickel
 oreDefault: false
 oreThreshold: 0.84
 oreScale: 25
