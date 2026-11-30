@@ -1,6 +1,8 @@
+
 name: "Pneumatic Bore"
-description: "Harvests materials from walls without needing power. Good for environments where power may not be inmediately available but lacks the range to mine roughly distributed walls.
-details: I really had to get creative to say it "fucking sucks" for spikey walls but profesionally..."
+description: "Harvests materials from walls without needing power. Good for environments where power may not be immediately available, but lacks the range to mine roughly distributed walls."
+details: "I really had to get creative to say it \"fucking sucks\" for spiky walls but professionally."
+
 type: BeamDrill
 health: 300
 fogRadius: 3
@@ -9,23 +11,27 @@ category: production
 destructible: true
 breakable: true
 buildVisibility: shown
+
 research: {
   parent: dark-moon
   requirements: [
     beryllium/100
   ]
 }
+
 tier: 3
 range: 1
 drillTime: 160
+
 drawer: {
-    type: DrawMulti
-    drawers: [
-        {
-            type: DrawDefault
-        }
-    ]
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+  ]
 }
+
 requirements: [
   beryllium/32
 ]
