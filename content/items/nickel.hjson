@@ -1,0 +1,7 @@
+type: material
+name: "Nickel"
+description: "A metallic resource used in corrosion-resistant alloys and advanced industrial materials."
+color: "a6a69a"
+hardness: 3
+cost: 1.1
+alwaysUnlocked: false

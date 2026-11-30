@@ -1,0 +1,7 @@
+type: material
+name: "Cobalt"
+description: "A metallic resource used in specialized alloys and advanced energy-storage materials."
+color: "426b9c"
+hardness: 3
+cost: 1.3
+alwaysUnlocked: false

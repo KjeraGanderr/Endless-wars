@@ -1,0 +1,7 @@
+type: material
+name: "Chromium"
+description: "A metallic resource used in stainless steel and high-performance alloys."
+color: "82949b"
+hardness: 3
+cost: 1.2
+alwaysUnlocked: false

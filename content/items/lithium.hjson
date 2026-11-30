@@ -1,0 +1,7 @@
+type: material
+name: "Lithium"
+description: "A lightweight mineral resource used in advanced batteries and energy-storage systems."
+color: "c4a8c9"
+hardness: 2
+cost: 1.2
+alwaysUnlocked: false
