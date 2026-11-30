@@ -1,0 +1,6 @@
+type: OreBlock
+item: chromium
+oreDefault: false
+oreThreshold: 0.87
+oreScale: 26
+variants: 3

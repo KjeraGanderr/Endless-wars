@@ -1,0 +1,6 @@
+type: OreBlock
+item: cobalt
+oreDefault: false
+oreThreshold: 0.88
+oreScale: 26
+variants: 3

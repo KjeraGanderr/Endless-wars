@@ -1,0 +1,6 @@
+type: OreBlock
+item: lithium
+oreDefault: false
+oreThreshold: 0.86
+oreScale: 25
+variants: 3

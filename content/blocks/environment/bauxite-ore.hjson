@@ -1,0 +1,6 @@
+type: OreBlock
+item: bauxite
+oreDefault: false
+oreThreshold: 0.83
+oreScale: 24
+variants: 3

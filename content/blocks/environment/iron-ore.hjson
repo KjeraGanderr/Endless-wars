@@ -1,0 +1,6 @@
+type: OreBlock
+item: iron
+oreDefault: false
+oreThreshold: 0.82
+oreScale: 24
+variants: 3

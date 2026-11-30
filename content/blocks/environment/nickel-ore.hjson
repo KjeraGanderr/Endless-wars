@@ -1,0 +1,6 @@
+type: OreBlock
+item: nickel
+oreDefault: false
+oreThreshold: 0.84
+oreScale: 25
+variants: 3
