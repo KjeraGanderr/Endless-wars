@@ -1,5 +1,5 @@
 type: OreBlock
-item: chromium
+itemDrop: chromium
 oreDefault: false
 oreThreshold: 0.87
 oreScale: 26
