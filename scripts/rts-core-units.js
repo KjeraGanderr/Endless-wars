@@ -10,12 +10,9 @@ const rtsCommands = Seq.with(
     UnitCommand.moveCommand,
     UnitCommand.repairCommand,
     UnitCommand.rebuildCommand,
-    UnitCommand.assistCommand,
-    UnitCommand.mineCommand
+    UnitCommand.assistCommand
 );
-
-coreUnits.forEach(unit => {
-    unit.playerControllable = false;
+    // Enable RTS command selection.
     unit.allowChangeCommands = true;
     unit.commands = rtsCommands.copy();
     unit.defaultCommand = UnitCommand.repairCommand;
