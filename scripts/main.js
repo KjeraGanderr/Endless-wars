@@ -1,3 +1,6 @@
+// Call other scripts
+require("rts-core-units");
+// Reveal and modify certain vanilla units i guess. I don't know what to put here sooooo
 UnitTypes.collaris.legCount = 10
 UnitTypes.latum.hidden = false
 UnitTypes.renale.hidden = false
