@@ -5,7 +5,11 @@ const coreUnits = [
     UnitTypes.incite,
     UnitTypes.emanate
 ];
-    // Match Alpha, Beta and Gamma controller logic.
+
+// Match Alpha, Beta and Gamma controller logic.
+coreUnits.forEach(unit => {
+    unit.playerControllable = true;
+
     unit.controller = u => u.team.isAI()
         ? new BuilderAI(true, 400)
         : new CommandAI();
