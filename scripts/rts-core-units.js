@@ -5,15 +5,8 @@ const coreUnits = [
     UnitTypes.incite,
     UnitTypes.emanate
 ];
-
-const rtsCommands = Seq.with(
-    UnitCommand.moveCommand,
-    UnitCommand.repairCommand,
-    UnitCommand.rebuildCommand,
-    UnitCommand.assistCommand
-);
-    // Enable RTS command selection.
-    unit.allowChangeCommands = true;
-    unit.commands = rtsCommands.copy();
-    unit.defaultCommand = UnitCommand.repairCommand;
+    // Match Alpha, Beta and Gamma controller logic.
+    unit.controller = u => u.team.isAI()
+        ? new BuilderAI(true, 400)
+        : new CommandAI();
 });
