@@ -1,7 +1,7 @@
 
 {
   name: "Metaglass Crucible"
-  description: "An advanced industrial furnace that combines sand, beryllium and lead to produce metaglass at an improved yield."
+  description: "An advanced industrial furnace that combines sand, beryllium and lead to produce metaglass at an improved yield. Outputs slag as a byproduct."
   type: GenericCrafter
   size: 3
   health: 450
