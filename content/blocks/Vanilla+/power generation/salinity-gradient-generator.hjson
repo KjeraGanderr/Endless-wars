@@ -58,7 +58,7 @@
       }
 
       output: {
-        power: 2.7
+        power: 3.666
       }
 
       drawer: {
