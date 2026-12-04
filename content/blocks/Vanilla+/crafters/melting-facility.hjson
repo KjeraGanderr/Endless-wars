@@ -68,7 +68,7 @@
           {
             type: DrawRegion
             suffix: "-rotator"
-            rotateSpeed: 1
+            rotateSpeed: 2.5
             spinSprite: true
           }
           {
