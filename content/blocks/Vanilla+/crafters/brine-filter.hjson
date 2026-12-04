@@ -37,7 +37,7 @@ jsonRecipes: [
       power: 0
     }
     output: {
-      items: []
+      items: ["salt/1"]
       liquids: ["water/0.25"]
       power: 0
     }
@@ -56,7 +56,7 @@ jsonRecipes: [
       power: 0
     }
     output: {
-      items: []
+      items: ["salt/2"]
       liquids: ["water/0.416667"]
       power: 0
     }
@@ -75,7 +75,7 @@ jsonRecipes: [
       power: 0
     }
     output: {
-      items: []
+      items: ["salt/1"]
       liquids: ["water/0.25"]
       power: 0
     }
