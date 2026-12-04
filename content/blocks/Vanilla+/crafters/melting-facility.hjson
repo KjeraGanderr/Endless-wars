@@ -1,4 +1,3 @@
-
 {
   name: "Melting Facility"
   description: "A foundry installation capable of disassembling materials into their components through multiple methods. Produces slag as a secondary output."
@@ -19,10 +18,18 @@
     type: DrawMulti
     drawers: [
       {
-        type: DrawDefault
+        type: DrawRegion
+        suffix: "-bottom"
       }
       {
         type: DrawRecipe
+      }
+      {
+        type: DrawRegion
+        suffix: "-slag"
+      }
+      {
+        type: DrawDefault
       }
     ]
   }
@@ -52,6 +59,19 @@
           "slag/100"
         ]
         power: 0
+      }
+
+      drawer: {
+        type: DrawMulti
+        drawers: [
+          {
+            type: DrawRotator
+            suffix: "-rotator"
+          }
+          {
+            type: DrawArcSmelt
+          }
+        ]
       }
     }
   ]
