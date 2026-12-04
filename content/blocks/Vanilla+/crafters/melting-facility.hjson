@@ -1,0 +1,67 @@
+
+{
+  name: "Melting Facility"
+  description: "A foundry installation capable of disassembling materials into their components through multiple methods. Produces slag as a secondary output."
+
+  type: MultiCrafter
+  size: 3
+  health: 600
+
+  itemCapacity: 60
+  liquidCapacity: 120
+  hasPower: true
+  hasLiquids: true
+
+  category: crafting
+  research: separator
+
+  drawer: {
+    type: DrawMulti
+    drawers: [
+      {
+        type: DrawDefault
+      }
+      {
+        type: DrawRecipe
+      }
+    ]
+  }
+
+  jsonRecipes: [
+    {
+      name: scrap-disassembly
+      localizedName: "Scrap Disassembly"
+      craftTime: 300
+
+      input: {
+        items: [
+          "scrap/40"
+        ]
+        liquids: []
+        power: 6
+      }
+
+      output: {
+        items: [
+          "beryllium/12"
+          "titanium/8"
+          "tungsten/8"
+          "graphite/12"
+        ]
+        liquids: [
+          "slag/100"
+        ]
+        power: 0
+      }
+    }
+  ]
+
+  requirements: [
+    copper/150
+    lead/120
+    graphite/100
+    titanium/100
+    silicon/80
+    tungsten/60
+  ]
+}
