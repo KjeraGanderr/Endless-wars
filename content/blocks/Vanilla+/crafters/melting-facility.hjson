@@ -22,12 +22,12 @@
         suffix: "-bottom"
       }
       {
-        type: DrawRecipe
+        type: DrawLiquidRegion
+        drawLiquid: slag
+        suffix: "-slag"
       }
       {
-        type: DrawLiquidRegion
-            drawLiquid: slag
-            suffix: "-slag"
+        type: DrawRecipe
       }
       {
         type: DrawDefault
@@ -57,7 +57,7 @@
           "graphite/12"
         ]
         liquids: [
-          "slag/100"
+          "slag/0.333333"
         ]
         power: 0
       }
@@ -66,8 +66,10 @@
         type: DrawMulti
         drawers: [
           {
-            type: DrawRotator
+            type: DrawRegion
             suffix: "-rotator"
+            rotateSpeed: 1
+            spinSprite: true
           }
           {
             type: DrawArcSmelt
