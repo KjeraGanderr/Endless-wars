@@ -1,0 +1,10 @@
+
+{
+  type: material
+  name: "Salt"
+  description: "An ionic compound formed by sodium and chloride, found in water and underground depots. Used in industrial and chemical processes."
+  color: "e8e5d5"
+  hardness: 1
+  cost: 1
+  alwaysUnlocked: true
+}
