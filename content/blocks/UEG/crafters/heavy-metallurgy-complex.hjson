@@ -29,7 +29,7 @@ jsonRecipes: [
             power: 0.12
         }
         output: {
-            items: ["tungsten-carbide/2"]
+            items: ["carbide/2"]
         }
         alwaysUnlocked: true
     }
