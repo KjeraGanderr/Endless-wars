@@ -1,7 +1,0 @@
-type: material
-name: "Tungsten Carbide"
-description: "An exceptionally hard industrial material used in heavy-duty components and advanced structures."
-color: "777b83"
-hardness: 4
-cost: 1.6
-alwaysUnlocked: false
