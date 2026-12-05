@@ -1,7 +1,7 @@
 type: Liquid
 name: "Chlorine"
-description: "A heavy hydrogen isotope processed for use in fusion reactors."
-color: "6cc9e8"
+description: "A highly reactive and oxidant gas that can be used in weapons, manufacturing and power generation."
+color: "
 gas: true
 temperature: 0.3
 viscosity: 0.35
