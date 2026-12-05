@@ -16,13 +16,13 @@ liquidCapacity: 20
 craftTime: 60
 consumes: {
   items: [salt/2]
-  liquid: water/0.0333333
+  liquid: water/0.18
   power: 3.3333333
 }
 
 outputLiquids: [
-  chlorine/1
-  hydrogen/1
+  chlorine/0.2
+  hydrogen/0.2
 ]
 liquidOutputDirections: [0, 2]
 dumpExtraLiquid: false
