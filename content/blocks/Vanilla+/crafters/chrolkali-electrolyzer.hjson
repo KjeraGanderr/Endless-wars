@@ -1,0 +1,76 @@
+type: GenericCrafter
+name: "Chrolkali Electrolyzer"
+size: 3
+health: 640
+rotate: true
+invertFlip: true
+regionRotated1: 3
+group: liquids
+
+hasItems: true
+hasLiquids: true
+outputsLiquid: true
+itemCapacity: 10
+liquidCapacity: 20
+
+craftTime: 60
+consumes: {
+  items: [salt/2]
+  liquid: water/0.0333333
+  power: 3.3333333
+}
+
+outputLiquids: [
+  chlorine/1
+  hydrogen/1
+]
+liquidOutputDirections: [0, 2]
+dumpExtraLiquid: false
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: water
+      padding: 2
+    }
+    {
+      type: DrawBubbles
+      color: "7693e3"
+      sides: 10
+      recurrence: 3
+      spread: 6
+      radius: 1.5
+      amount: 20
+    }
+    {
+      type: DrawRegion
+    }
+    {
+      type: DrawLiquidOutputs
+    }
+    {
+      type: DrawGlowRegion
+      suffix: -glow
+      alpha: 0.7
+      color: c4bdf3
+      glowIntensity: 0.3
+      glowScale: 6
+    }
+  ]
+}
+
+ambientSound: loopElectricHum
+ambientSoundVolume: 0.08
+
+requirements: [
+  tungsten/80
+  silicon/60
+  oxide/35
+]
+category: crafting
