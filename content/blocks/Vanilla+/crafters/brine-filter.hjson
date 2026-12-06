@@ -37,7 +37,7 @@ jsonRecipes: [
       power: 0
     }
     output: {
-      items: ["salt/1"]
+      items: []
       liquids: ["water/0.25"]
       power: 0
     }
@@ -56,7 +56,7 @@ jsonRecipes: [
       power: 0
     }
     output: {
-      items: ["salt/2"]
+      items: []
       liquids: ["water/0.416667"]
       power: 0
     }
@@ -75,8 +75,65 @@ jsonRecipes: [
       power: 0
     }
     output: {
-      items: ["salt/1"]
+      items: []
       liquids: ["water/0.25"]
+      power: 0
+    }
+  }
+  {
+    name: orange-brine-salt-recovery
+    localizedName: "Orange Brine Salt Recovery"
+    craftTime: 60
+    drawer: {
+      type: DrawRegion
+      suffix: "-orange-salt"
+    }
+    input: {
+      items: []
+      liquids: ["orange-brine/0.3"]
+      power: 0
+    }
+    output: {
+      items: ["salt/2"]
+      liquids: ["water/0.083333"]
+      power: 0
+    }
+  }
+  {
+    name: cyan-brine-salt-recovery
+    localizedName: "Cyan Brine Salt Recovery"
+    craftTime: 60
+    drawer: {
+      type: DrawRegion
+      suffix: "-cyan-salt"
+    }
+    input: {
+      items: []
+      liquids: ["cyan-brine/0.5"]
+      power: 0
+    }
+    output: {
+      items: ["salt/4"]
+      liquids: ["water/0.138889"]
+      power: 0
+    }
+  }
+  {
+    name: purple-brine-salt-recovery
+    localizedName: "Purple Brine Salt Recovery"
+    craftTime: 60
+    drawer: {
+      type: DrawRegion
+      suffix: "-purple-salt"
+    }
+    input: {
+      items: []
+      liquids: ["purple-brine/0.25"]
+      power: 0
+    }
+    output: {
+      items: ["salt/2"]
+      liquids: ["water/0.083333"]
       power: 0
     }
   }
