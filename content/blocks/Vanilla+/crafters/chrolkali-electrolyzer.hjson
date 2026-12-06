@@ -67,7 +67,7 @@ drawer: {
 
 ambientSound: loopElectricHum
 ambientSoundVolume: 0.08
-research: brine-filter
+research: salinity-gradient-generator
 requirements: [
   tungsten/80
   silicon/60
