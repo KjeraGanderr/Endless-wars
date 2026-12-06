@@ -17,7 +17,6 @@ ambientSound: kiln
 ambientSoundVolume: 0.5
 
 drawer: {
-drawer: {
   type: DrawMulti
   drawers: [
     {
