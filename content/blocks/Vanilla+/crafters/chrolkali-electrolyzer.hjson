@@ -17,7 +17,7 @@ craftTime: 60
 consumes: {
   items: [salt/2]
   liquid: water/0.18
-  power: 3.3333333
+  power: 1
 }
 
 outputLiquids: [
