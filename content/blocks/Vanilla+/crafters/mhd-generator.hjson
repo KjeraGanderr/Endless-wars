@@ -11,7 +11,7 @@ liquidCapacity: 30
 itemCapacity: 10
 
 category: power
-research: chemical-combustion-chamber
+research: chrolkali-electrolyzer
 
 ambientSound: kiln
 ambientSoundVolume: 0.5
