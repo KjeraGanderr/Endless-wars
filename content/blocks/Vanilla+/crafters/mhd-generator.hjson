@@ -37,8 +37,8 @@ drawer: {
       type: DrawParticles
       color: 777777
       alpha: 0.55
-      particles: 55
-      particleLife: 90
+      particles: 25
+      particleLife: 60
       particleRad: 14
       particleSize: 3
       fadeMargin: 0.4
