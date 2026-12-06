@@ -17,6 +17,7 @@ ambientSound: kiln
 ambientSoundVolume: 0.5
 
 drawer: {
+drawer: {
   type: DrawMulti
   drawers: [
     {
@@ -27,8 +28,11 @@ drawer: {
       type: DrawDefault
     }
     {
+      type: DrawRecipe
+    }
+    {
       type: DrawArcSmelt
-      particles: 20
+      particles: 30
       particleLife: 30
       flameRad: 2
       alpha: 0.8
@@ -36,13 +40,14 @@ drawer: {
     {
       type: DrawParticles
       color: 777777
-      alpha: 0.55
-      particles: 25
-      particleLife: 60
+      alpha: 0.7
+      particles: 6
+      particleLife: 90
       particleRad: 14
       particleSize: 3
       fadeMargin: 0.4
       rotateScl: 3
+      reverse: true
     }
     {
       type: DrawGlowRegion
