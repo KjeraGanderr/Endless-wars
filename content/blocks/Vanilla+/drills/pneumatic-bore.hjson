@@ -29,6 +29,18 @@ drawer: {
     {
       type: DrawDefault
     }
+    {
+      type: DrawParticles
+      color: 777777
+      alpha: 0.7
+      particles: 10
+      particleLife: 30
+      particleRad: 14
+      particleSize: 1
+      fadeMargin: 0.4
+      rotateScl: 3
+      reverse: true
+    }
   ]
 }
 
