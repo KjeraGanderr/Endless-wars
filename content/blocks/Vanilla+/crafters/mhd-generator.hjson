@@ -1,0 +1,130 @@
+type: MultiCrafter
+name: "MHD Generator"
+description: "A magnetohydrodynamic generator that produces electricity through the ignition of rocket engines and plasma extraction. Has three different propellant and fuel configurations."
+
+size: 3
+health: 1000
+craftTime: 60
+
+hasLiquids: true
+liquidCapacity: 30
+itemCapacity: 10
+
+category: power
+research: chemical-combustion-chamber
+
+ambientSound: kiln
+ambientSoundVolume: 0.5
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawArcSmelt
+      particles: 20
+      particleLife: 30
+      flameRad: 2
+      alpha: 0.8
+    }
+    {
+      type: DrawParticles
+      color: 777777
+      alpha: 0.55
+      particles: 55
+      particleLife: 90
+      particleRad: 14
+      particleSize: 3
+      fadeMargin: 0.4
+      rotateScl: 3
+    }
+    {
+      type: DrawGlowRegion
+      suffix: -glow
+    }
+  ]
+}
+
+jsonRecipes: [
+  {
+    name: hydrolox
+    localizedName: "Hydrolox Generation"
+    craftTime: 60
+    drawer: {
+      type: DrawRegion
+      suffix: -hydrolox
+    }
+    input: {
+      items: []
+      liquids: [
+        "hydrogen/0.1"
+        "ozone/0.2"
+        "water/0.1"
+      ]
+      power: 0
+    }
+    output: {
+      items: []
+      liquids: []
+      power: 9
+    }
+  }
+  {
+    name: hypergolic
+    localizedName: "Hypergolic Generation"
+    craftTime: 60
+    drawer: {
+      type: DrawRegion
+      suffix: -hypergolic
+    }
+    input: {
+      items: []
+      liquids: [
+        "hydrogen/0.15"
+        "chlorine/0.45"
+      ]
+      power: 0
+    }
+    output: {
+      items: []
+      liquids: []
+      power: 12.5
+    }
+  }
+  {
+    name: ntr
+    localizedName: "Nuclear Thermal Generation"
+    craftTime: 300
+    drawer: {
+      type: DrawRegion
+      suffix: -ntr
+    }
+    input: {
+      items: [
+        "thorium/1"
+      ]
+      liquids: [
+        "hydrogen/0.016667"
+      ]
+      power: 0
+    }
+    output: {
+      items: []
+      liquids: []
+      power: 8
+    }
+  }
+]
+
+requirements: [
+  "graphite/130"
+  "tungsten/75"
+  "oxide/50"
+  "titanium/80"
+]
