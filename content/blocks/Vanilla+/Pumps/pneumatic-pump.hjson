@@ -1,7 +1,7 @@
 {
   name: "Pneumatic Pump"
   description: "Can pump liquids indefinitely once placed upon a liquid tile, without power or liquid requirements."
-  details: "If you are to compare it to the mechanical pump it is EVEN WORSE but uh what would you expect about the erekirian malis? good flow? ABSOLUTELY NOT!?"
+  details: "If you are to compare it to the mechanical pump it is EVEN WORSE! but uh what would you expect about the erekirian malis? good flow? ABSOLUTELY NOT!?"
   type: Pump
   size: 2
   health: 300
@@ -13,5 +13,5 @@
     beryllium/60
   ]
   category: liquid
-  research: pneumatic-cliff-crusher
+  research: dark-moon
 }
