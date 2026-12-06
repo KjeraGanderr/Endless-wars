@@ -1,5 +1,5 @@
 
-type: flying
+type: payload
 name: "Nocturne"
 description: "A heavy aerial transport unit capable of carrying units and structures."
 
@@ -17,9 +17,9 @@ armor: 3
 hitSize: 16
 itemCapacity: 120
 mineSpeed: 2.5
-mineTier: 3
+mineTier: 8
 mineWalls: true
-mineFloor: false
+mineFloor: true
 mineBeamOffset: 4
 
 
@@ -32,11 +32,8 @@ outlineColor: "2d2f39"
 abilities: [
   {
     type: RegenAbility
-    percentAmount: 1
+    percentAmount: 0.016
     regenTime: 60
   }
 ]
-
-weapons: []
-
 research: aria
