@@ -125,7 +125,7 @@ jsonRecipes: [
     }
   }
 ]
-
+research: chrolkali-electrolyzer
 requirements: [
   "graphite/130"
   "tungsten/75"
