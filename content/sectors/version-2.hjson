@@ -1,4 +1,5 @@
 planet: dark-moon
-name: "Version-2"
+name: "Version 2"
+description: "Following our defeat in Erekir, few of our forces remain. We ought to retreat to this celestial body. Once an equipment testing location, this moon contains several small bases we can retreat to."
 sector: 16
-difficulty: 2
+difficulty: 4
