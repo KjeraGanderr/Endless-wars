@@ -4,6 +4,6 @@ isLiquid: true
 variants: 3
 solid: false
 cacheLayer: water
-placeableOn: false
+placeableOn: true
 liquidDrop: purple-brine
 drownTime: 180
