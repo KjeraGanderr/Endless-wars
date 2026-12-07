@@ -1,31 +1,80 @@
+
 generator: "PlanetGenerator"
 solarSystem: sun
 parent: sun
 orbitRadius: 83.37
 name: "Dark Moon"
+
 clearSectorOnLose: false
 allowLaunchSchematics: true
 allowLaunchToNumbered: false
 allowLaunchLoadout: true
 allowSectorInvasion: false
+
 hasAtmosphere: true
 visible: true
-updateLighting: false
+updateLighting: true
+
 defaultCore: core-bastion
 sectorSize: 1
 radius: 0.9
+
 bloom: true
 startSector: 16
-iconColor: 8C6AA8
+
+iconColor: "8C6AA8"
+atmosphereColor: "62576F"
+landCloudColor: "82738F"
+
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3
+
+mesh: {
+    type: HexMesh
+    divisions: 6
+}
+
+cloudMesh: {
+    type: MultiMesh
+    meshes: [
+        {
+            type: HexSkyMesh
+            seed: 11
+            speed: 0.15
+            radius: 0.13
+            divisions: 5
+            color: "777080C0"
+            octaves: 2
+            persistence: 0.45
+            scale: 0.9
+            thresh: 0.38
+        }
+        {
+            type: HexSkyMesh
+            seed: 1
+            speed: 0.6
+            radius: 0.16
+            divisions: 5
+            color: "B0A7B8A0"
+            octaves: 2
+            persistence: 0.45
+            scale: 1.0
+            thresh: 0.41
+        }
+    ]
+}
+
 accessible: true
 alwaysUnlocked: true
+
 campaignRuleDefaults: {
-	fog: true
-	showSpawns: true
+    fog: true
+    showSpawns: true
 }
+
 research: {
-	planet: dark-moon
-	root: true
-	requiresUnlock: false
-	name: "Dark Moon"
+    planet: dark-moon
+    root: true
+    requiresUnlock: false
+    name: "Dark Moon"
 }
