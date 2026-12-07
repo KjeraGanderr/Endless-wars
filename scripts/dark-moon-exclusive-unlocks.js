@@ -1,0 +1,1 @@
+//Basically, this script what does is, temporarily unlock both Serpulo and Erekir tech trees when you're playing a Dark Moon campaign map, but limited to Dark Moon, they would still require to be unlocked normally in their home planets
