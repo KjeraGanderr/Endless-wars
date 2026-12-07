@@ -21,7 +21,6 @@ radius: 0.9
 
 bloom: true
 startSector: 16
-defaultEnv: 0
 iconColor: "8C6AA8"
 atmosphereColor: "62576F"
 landCloudColor: "82738F"
