@@ -13,7 +13,7 @@ visible: true
 updateLighting: false
 defaultCore: core-bastion
 sectorSize: 1
-radius: 0.8
+radius: 0.9
 bloom: true
 startSector: 16
 iconColor: 8C6AA8
