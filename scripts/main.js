@@ -1,4 +1,5 @@
 // Call other scripts
+require("dark-moon-exclusive-unlocks");
 require("rts-core-units");
 // Reveal and modify certain vanilla units i guess. I don't know what to put here sooooo
 UnitTypes.collaris.legCount = 10
