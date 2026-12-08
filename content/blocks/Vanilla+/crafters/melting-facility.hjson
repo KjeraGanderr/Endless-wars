@@ -12,7 +12,7 @@
   hasLiquids: true
 
   category: crafting
-  research: separator
+  research: pneumatic-cliff-crusher
 
   drawer: {
     type: DrawMulti
