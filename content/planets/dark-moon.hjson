@@ -15,7 +15,7 @@ hasAtmosphere: true
 visible: true
 updateLighting: true
 defaultEnv: 249
-
+autoAssignPlanet: true
 rules: {
   env: 249
 }
