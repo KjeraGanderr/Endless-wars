@@ -14,7 +14,11 @@ allowSectorInvasion: false
 hasAtmosphere: true
 visible: true
 updateLighting: true
+defaultEnv: 249
 
+rules: {
+  env: 249
+}
 defaultCore: core-bastion
 sectorSize: 1
 radius: 0.9
