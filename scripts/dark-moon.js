@@ -15,6 +15,9 @@ let originalEnvEnabled = [];
 let originalEnvDisabled = [];
 let originalEnvRequired = [];
 
+let trackedBlocks = [];
+let originalAlwaysUnlocked = [];
+
 Events.on(EventType.ContentInitEvent, () => {
     if (initialized) return;
     initialized = true;
@@ -53,29 +56,42 @@ Events.on(EventType.ContentInitEvent, () => {
         darkMoon.name
     );
 
-    // Add Dark Moon to every block explicitly assigned
-    // to Serpulo or Erekir.
+    // Register blocks explicitly assigned to Serpulo or Erekir.
+    // Also add Dark Moon to their planet visibility list.
     let addedBlocks = 0;
 
     Vars.content.blocks().each(block => {
         const shown = block.shownPlanets;
 
-        if (
+        const belongsToMainPlanets =
             !shown.isEmpty() &&
             (
                 shown.contains(Planets.serpulo) ||
                 shown.contains(Planets.erekir)
-            ) &&
-            !shown.contains(darkMoon)
-        ) {
-            shown.add(darkMoon);
-            addedBlocks++;
+            );
+
+        if (belongsToMainPlanets) {
+
+            // Save the original unlock state.
+            trackedBlocks.push(block);
+            originalAlwaysUnlocked.push(block.alwaysUnlocked);
+
+            // Make the block available on Dark Moon.
+            if (!shown.contains(darkMoon)) {
+                shown.add(darkMoon);
+                addedBlocks++;
+            }
         }
     });
 
     Log.info(
         "[Dark Moon] Added @ blocks to the planet.",
         addedBlocks
+    );
+
+    Log.info(
+        "[Dark Moon] Registered @ blocks for temporary unlocks.",
+        trackedBlocks.length
     );
 
     // Register every unit AFTER mod content has loaded.
@@ -92,10 +108,17 @@ Events.on(EventType.ContentInitEvent, () => {
     );
 });
 
-// Restore original environment restrictions whenever rules load.
+// Restore original block unlock states and unit environment
+// restrictions whenever rules load.
 // Then override them only while playing on Dark Moon.
 Events.on(EventType.RulesLoadEvent, event => {
 
+    // Restore the original unlock state of every tracked block.
+    for (let i = 0; i < trackedBlocks.length; i++) {
+        trackedBlocks[i].alwaysUnlocked = originalAlwaysUnlocked[i];
+    }
+
+    // Restore original environment restrictions.
     for (let i = 0; i < trackedUnits.length; i++) {
         const unit = trackedUnits[i];
 
@@ -110,6 +133,19 @@ Events.on(EventType.RulesLoadEvent, event => {
     ) {
         return;
     }
+
+    // Temporarily unlock all tracked blocks on Dark Moon.
+    let unlockedBlocks = 0;
+
+    for (let i = 0; i < trackedBlocks.length; i++) {
+        trackedBlocks[i].alwaysUnlocked = true;
+        unlockedBlocks++;
+    }
+
+    Log.info(
+        "[Dark Moon] Temporarily unlocked @ blocks.",
+        unlockedBlocks
+    );
 
     const environment = event.rules.env;
 
