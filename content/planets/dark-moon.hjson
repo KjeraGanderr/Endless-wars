@@ -15,7 +15,7 @@ hasAtmosphere: true
 visible: true
 updateLighting: true
 defaultEnv: 249
-
+autoAssignPlanet: true
 defaultCore: core-bastion
 sectorSize: 1
 radius: 0.9
