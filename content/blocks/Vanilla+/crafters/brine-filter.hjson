@@ -8,7 +8,7 @@ hasLiquids: true
 liquidCapacity: 30
 itemCapacity: 10
 category: crafting
-research: pneumatic-water-pump
+research: pneumatic-pump
 
 drawer: {
   type: DrawMulti
