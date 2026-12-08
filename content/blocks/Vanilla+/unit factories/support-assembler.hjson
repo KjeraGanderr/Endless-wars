@@ -30,6 +30,7 @@ plans: [
 ]
 
 category: units
+research: support-refabricator
 
 requirements: [
   silicon/300
