@@ -10,13 +10,24 @@
     var dmBackup = [];
     var dmSeen = {};
 
-    Log.info("[DM] Combined script initialized.");
-
     // ==========================================
-    // BACKUP AND RESTORE
+    // TEMPORARY TECH TREE UNLOCKS
     // ==========================================
 
-    function dmBackupContent(content, planet){
+    function dmRestoreUnlocks(){
+
+        for(var i = 0; i < dmBackup.length; i++){
+
+            var entry = dmBackup[i];
+
+            entry.content.alwaysUnlocked = entry.previous;
+        }
+
+        dmBackup = [];
+        dmSeen = {};
+    }
+
+    function dmBackupUnlock(content){
 
         var key = String(content.id);
 
@@ -26,37 +37,11 @@
 
         dmBackup.push({
             content: content,
-            previousUnlock: content.alwaysUnlocked,
-            previousShown: content.shownPlanets.contains(planet)
+            previous: content.alwaysUnlocked
         });
     }
 
-    function dmRestore(){
-
-        for(var i = 0; i < dmBackup.length; i++){
-
-            var entry = dmBackup[i];
-
-            entry.content.alwaysUnlocked = entry.previousUnlock;
-
-            if(entry.previousShown){
-                entry.content.shownPlanets.add(dmPlanets.serpulo);
-            }
-        }
-
-        dmBackup = [];
-        dmSeen = {};
-
-        Log.info("[DM] Temporary changes restored.");
-    }
-
-    // ==========================================
-    // UNLOCK AND SHOW CONTENT
-    // ==========================================
-
-    function dmUnlockTree(planet, darkMoon){
-
-        var count = 0;
+    function dmUnlockTree(planet){
 
         dmTechTree.all.each(function(node){
 
@@ -72,29 +57,20 @@
 
             if(content == null) return;
 
-            dmBackupContent(content, darkMoon);
-
+            dmBackupUnlock(content);
             content.alwaysUnlocked = true;
-            content.shownPlanets.add(darkMoon);
-
-            count++;
         });
-
-        Log.info("[DM] Processed " + count + " nodes from " + planet.name + ".");
     }
 
-    function dmUpdateContent(){
+    function dmUpdateUnlocks(){
 
-        var darkMoon = Vars.state.getPlanet();
+        var planet = Vars.state.getPlanet();
 
-        if(darkMoon == null) return;
+        if(planet == null) return;
+        if(String(planet.name) != dmPlanetName) return;
 
-        if(String(darkMoon.name) != dmPlanetName) return;
-
-        dmUnlockTree(dmPlanets.serpulo, darkMoon);
-        dmUnlockTree(dmPlanets.erekir, darkMoon);
-
-        Log.info("[DM] Both tech trees unlocked and shown on Dark Moon.");
+        dmUnlockTree(dmPlanets.serpulo);
+        dmUnlockTree(dmPlanets.erekir);
     }
 
     // ==========================================
@@ -105,7 +81,8 @@
 
         var rules = Vars.state.rules;
 
-        if(rules == null || rules.sector == null) return;
+        if(rules == null) return;
+        if(rules.sector == null) return;
         if(rules.sector.planet == null) return;
 
         if(String(rules.sector.planet.name) != dmPlanetName) return;
@@ -113,45 +90,41 @@
         rules.attributes.clear();
         rules.env = Vars.defaultEnv;
         rules.planet = dmPlanets.sun;
-
-        Log.info("[DM] Mixed Tech applied. Rules planet: " + rules.planet.name);
     }
 
     // ==========================================
     // EVENTS
     // ==========================================
 
-    Events.on(dmEvents.WorldLoadBeginEvent, function(){
+    Log.info("[DM] Script loaded.");
 
-        Log.info("[DM] WorldLoadBeginEvent.");
-        dmRestore();
+    Events.on(dmEvents.WorldLoadBeginEvent, function(){
+        dmRestoreUnlocks();
     });
 
     Events.on(dmEvents.WorldLoadEvent, function(){
-
-        Log.info("[DM] WorldLoadEvent.");
-
-        dmUpdateContent();
+        dmUpdateUnlocks();
         dmApplyMixedTech();
     });
 
     Events.on(dmEvents.RulesLoadEvent, function(){
-
-        Log.info("[DM] RulesLoadEvent.");
         dmApplyMixedTech();
     });
 
     Events.on(dmEvents.PlayEvent, function(){
 
-        Log.info("[DM] PlayEvent.");
-
         dmApplyMixedTech();
+
+        var rules = Vars.state.rules;
+
+        if(rules.sector == null || rules.sector.planet == null) return;
+        if(String(rules.sector.planet.name) != dmPlanetName) return;
+
+        Log.info("[DM] Final rules planet: " + rules.planet.name);
     });
 
     Events.on(dmEvents.ResetEvent, function(){
-
-        Log.info("[DM] ResetEvent.");
-        dmRestore();
+        dmRestoreUnlocks();
     });
 
 })();
