@@ -1,55 +1,62 @@
 
 (function(){
 
-    // ==========================================
-    // DARK MOON - EXCLUSIVE UNLOCKS + MIXED TECH
-    // ==========================================
-
     var dmTechTree = Packages.mindustry.content.TechTree;
     var dmPlanets = Packages.mindustry.content.Planets;
     var dmEvents = Packages.mindustry.game.EventType;
 
     var dmPlanetName = "dark-moon";
 
+    var dmBackup = [];
+    var dmSeen = {};
+
+    Log.info("[DM] Combined script initialized.");
+
     // ==========================================
-    // TEMPORARY UNLOCK BACKUP
+    // BACKUP AND RESTORE
     // ==========================================
 
-    var dmUnlockBackup = [];
-    var dmUnlockSeen = {};
-
-    function dmBackupUnlockState(content){
+    function dmBackupContent(content, planet){
 
         var key = String(content.id);
 
-        if(dmUnlockSeen[key]) return;
+        if(dmSeen[key]) return;
 
-        dmUnlockSeen[key] = true;
+        dmSeen[key] = true;
 
-        dmUnlockBackup.push({
+        dmBackup.push({
             content: content,
-            previous: content.alwaysUnlocked
+            previousUnlock: content.alwaysUnlocked,
+            previousShown: content.shownPlanets.contains(planet)
         });
     }
 
-    function dmRestoreUnlocks(){
+    function dmRestore(){
 
-        for(var i = 0; i < dmUnlockBackup.length; i++){
+        for(var i = 0; i < dmBackup.length; i++){
 
-            var entry = dmUnlockBackup[i];
+            var entry = dmBackup[i];
 
-            entry.content.alwaysUnlocked = entry.previous;
+            entry.content.alwaysUnlocked = entry.previousUnlock;
+
+            if(entry.previousShown){
+                entry.content.shownPlanets.add(dmPlanets.serpulo);
+            }
         }
 
-        dmUnlockBackup = [];
-        dmUnlockSeen = {};
+        dmBackup = [];
+        dmSeen = {};
+
+        Log.info("[DM] Temporary changes restored.");
     }
 
     // ==========================================
-    // PLANET TECH TREE UNLOCKS
+    // UNLOCK AND SHOW CONTENT
     // ==========================================
 
-    function dmUnlockPlanetTree(planet){
+    function dmUnlockTree(planet, darkMoon){
+
+        var count = 0;
 
         dmTechTree.all.each(function(node){
 
@@ -65,104 +72,86 @@
 
             if(content == null) return;
 
-            dmBackupUnlockState(content);
+            dmBackupContent(content, darkMoon);
 
             content.alwaysUnlocked = true;
+            content.shownPlanets.add(darkMoon);
+
+            count++;
         });
+
+        Log.info("[DM] Processed " + count + " nodes from " + planet.name + ".");
     }
 
-    function dmUpdateUnlocks(){
+    function dmUpdateContent(){
 
-        dmRestoreUnlocks();
+        var darkMoon = Vars.state.getPlanet();
 
-        var planet = Vars.state.getPlanet();
+        if(darkMoon == null) return;
 
-        if(planet == null) return;
+        if(String(darkMoon.name) != dmPlanetName) return;
 
-        if(String(planet.name) != dmPlanetName) return;
+        dmUnlockTree(dmPlanets.serpulo, darkMoon);
+        dmUnlockTree(dmPlanets.erekir, darkMoon);
 
-        dmUnlockPlanetTree(dmPlanets.serpulo);
-        dmUnlockPlanetTree(dmPlanets.erekir);
-
-        Log.info("[DM] Serpulo and Erekir tech trees temporarily unlocked.");
+        Log.info("[DM] Both tech trees unlocked and shown on Dark Moon.");
     }
 
     // ==========================================
     // MIXED TECH
     // ==========================================
 
-    function dmIsDarkMoon(){
-
-        var rules = Vars.state.rules;
-
-        if(rules == null) return false;
-        if(rules.sector == null) return false;
-        if(rules.sector.planet == null) return false;
-
-        return String(rules.sector.planet.name) == dmPlanetName;
-    }
-
     function dmApplyMixedTech(){
 
-        if(!dmIsDarkMoon()) return;
-
         var rules = Vars.state.rules;
+
+        if(rules == null || rules.sector == null) return;
+        if(rules.sector.planet == null) return;
+
+        if(String(rules.sector.planet.name) != dmPlanetName) return;
 
         rules.attributes.clear();
         rules.env = Vars.defaultEnv;
         rules.planet = dmPlanets.sun;
 
-        Log.info("[DM] Mixed Tech applied.");
-        Log.info("[DM] Rules planet: " + rules.planet.name);
-        Log.info("[DM] Rules env: " + rules.env);
+        Log.info("[DM] Mixed Tech applied. Rules planet: " + rules.planet.name);
     }
 
     // ==========================================
-    // EVENT REGISTRATION
+    // EVENTS
     // ==========================================
 
-    Log.info("[DM] Combined Dark Moon script loaded.");
-
-    // Restore temporary unlocks before another world loads.
     Events.on(dmEvents.WorldLoadBeginEvent, function(){
 
-        dmRestoreUnlocks();
-
-        Log.info("[DM] Previous temporary unlocks restored.");
+        Log.info("[DM] WorldLoadBeginEvent.");
+        dmRestore();
     });
 
-    // Unlock both tech trees and apply mixed tech after world loading.
     Events.on(dmEvents.WorldLoadEvent, function(){
 
-        dmUpdateUnlocks();
+        Log.info("[DM] WorldLoadEvent.");
+
+        dmUpdateContent();
         dmApplyMixedTech();
     });
 
-    // Apply mixed tech after map rules have been loaded.
     Events.on(dmEvents.RulesLoadEvent, function(){
 
+        Log.info("[DM] RulesLoadEvent.");
         dmApplyMixedTech();
     });
 
-    // Final mixed-tech check when gameplay starts.
     Events.on(dmEvents.PlayEvent, function(){
 
+        Log.info("[DM] PlayEvent.");
+
         dmApplyMixedTech();
-
-        if(!dmIsDarkMoon()) return;
-
-        var rules = Vars.state.rules;
-
-        Log.info("[DM] Final rules planet: " + rules.planet.name);
-        Log.info("[DM] Final rules env: " + rules.env);
     });
 
-    // Restore temporary unlocks when leaving/resetting the world.
     Events.on(dmEvents.ResetEvent, function(){
 
-        dmRestoreUnlocks();
-
-        Log.info("[DM] Temporary unlocks restored after reset.");
+        Log.info("[DM] ResetEvent.");
+        dmRestore();
     });
 
 })();
