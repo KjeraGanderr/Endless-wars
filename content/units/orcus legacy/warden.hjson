@@ -1,0 +1,20 @@
+type: flying
+health: 1000
+armor: 3
+name: "Warden"
+  description: "Core unit of the Castle core. Well armored. Can build, mine counts with a microwave missile to disable multiple enemy units in close range."
+controller: BuilderAI
+isEnemy: false
+mineWalls: true
+mineFloor: true
+flying: true
+buildSpeed: 2
+accel: 0.09
+drag: 0.3
+mineSpeed: 7
+mineTier: 3
+speed: 1.9
+rotateSpeed: 5.5
+size: 5.5
+itemCapacity: 100
+outlineColor: "37383d"
