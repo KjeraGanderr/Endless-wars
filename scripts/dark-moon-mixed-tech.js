@@ -1,26 +1,30 @@
 //This script makes it so you can access both Erekir and Serpulo tech in Dark Moon, will have limited functionality if you don't have everything unlocked in the mentioned planets, so it complements DM Exclusive Unlocks 
 
 
-var Planets = Packages.mindustry.content.Planets;
 
-var WorldLoadEvent =
-    Packages.mindustry.game.EventType.WorldLoadEvent;
+(function(){
 
-var darkMoonName = "dark-moon";
+    var planets = Packages.mindustry.content.Planets;
+    var worldLoadEvent =
+        Packages.mindustry.game.EventType.WorldLoadEvent;
 
-function applyDarkMoonAny(){
+    var darkMoonName = "dark-moon";
 
-    var rules = Vars.state.rules;
+    function applyDarkMoonAny(){
 
-    if(rules.planet == null) return;
+        var rules = Vars.state.rules;
 
-    if(String(rules.planet.name) != darkMoonName) return;
+        if(rules.planet == null) return;
 
-    rules.attributes.clear();
-    rules.env = Vars.defaultEnv;
-    rules.planet = Planets.sun;
-}
+        if(String(rules.planet.name) != darkMoonName) return;
 
-Events.on(WorldLoadEvent, function(){
-    applyDarkMoonAny();
-});
+        rules.attributes.clear();
+        rules.env = Vars.defaultEnv;
+        rules.planet = planets.sun;
+    }
+
+    Events.on(worldLoadEvent, function(){
+        applyDarkMoonAny();
+    });
+
+})();
