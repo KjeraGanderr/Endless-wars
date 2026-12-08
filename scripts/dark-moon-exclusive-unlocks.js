@@ -1,57 +1,50 @@
 //Basically, this script what does is, temporarily unlock both Serpulo and Erekir tech trees when you're playing a Dark Moon campaign map, but limited to Dark Moon, they would still require to be unlocked normally in their home planets
 
-var TechTree = Packages.mindustry.content.TechTree;
-var Planets = Packages.mindustry.content.Planets;
 
-var WorldLoadBeginEvent =
-    Packages.mindustry.game.EventType.WorldLoadBeginEvent;
+var dmUnlockTechTree = Packages.mindustry.content.TechTree;
+var dmUnlockPlanets = Packages.mindustry.content.Planets;
+var dmUnlockEvents = Packages.mindustry.game.EventType;
 
-var WorldLoadEvent =
-    Packages.mindustry.game.EventType.WorldLoadEvent;
+var dmUnlockPlanetName = "dark-moon";
 
-var ResetEvent =
-    Packages.mindustry.game.EventType.ResetEvent;
+var dmUnlockBackup = [];
+var dmUnlockSeen = {};
 
-var darkMoonName = "dark-moon";
-
-var darkMoonUnlockBackup = [];
-var darkMoonUnlockSeen = {};
-
-function backupUnlockState(content){
+function dmBackupUnlockState(content){
 
     var key = String(content.id);
 
-    if(darkMoonUnlockSeen[key]) return;
+    if(dmUnlockSeen[key]) return;
 
-    darkMoonUnlockSeen[key] = true;
+    dmUnlockSeen[key] = true;
 
-    darkMoonUnlockBackup.push({
+    dmUnlockBackup.push({
         content: content,
         previous: content.alwaysUnlocked
     });
 }
 
-function restoreDarkMoonUnlocks(){
+function dmRestoreUnlocks(){
 
-    for(var i = 0; i < darkMoonUnlockBackup.length; i++){
+    for(var i = 0; i < dmUnlockBackup.length; i++){
 
-        var entry = darkMoonUnlockBackup[i];
+        var entry = dmUnlockBackup[i];
 
         entry.content.alwaysUnlocked = entry.previous;
     }
 
-    darkMoonUnlockBackup = [];
-    darkMoonUnlockSeen = {};
+    dmUnlockBackup = [];
+    dmUnlockSeen = {};
 }
 
-function unlockPlanetTree(planet){
+function dmUnlockPlanetTree(planet){
 
-    TechTree.all.each(function(node){
+    dmUnlockTechTree.all.each(function(node){
 
         var nodePlanet = node.planet;
 
         if(nodePlanet == null){
-            nodePlanet = Planets.serpulo;
+            nodePlanet = dmUnlockPlanets.serpulo;
         }
 
         if(nodePlanet != planet) return;
@@ -60,34 +53,34 @@ function unlockPlanetTree(planet){
 
         if(content == null) return;
 
-        backupUnlockState(content);
+        dmBackupUnlockState(content);
 
         content.alwaysUnlocked = true;
     });
 }
 
-function updateDarkMoonUnlocks(){
+function dmUpdateUnlocks(){
 
-    restoreDarkMoonUnlocks();
+    dmRestoreUnlocks();
 
     var planet = Vars.state.getPlanet();
 
     if(planet == null) return;
 
-    if(planet.name != darkMoonName) return;
+    if(planet.name != dmUnlockPlanetName) return;
 
-    unlockPlanetTree(Planets.serpulo);
-    unlockPlanetTree(Planets.erekir);
+    dmUnlockPlanetTree(dmUnlockPlanets.serpulo);
+    dmUnlockPlanetTree(dmUnlockPlanets.erekir);
 }
 
-Events.on(WorldLoadBeginEvent, function(){
-    restoreDarkMoonUnlocks();
+Events.on(dmUnlockEvents.WorldLoadBeginEvent, function(){
+    dmRestoreUnlocks();
 });
 
-Events.on(WorldLoadEvent, function(){
-    updateDarkMoonUnlocks();
+Events.on(dmUnlockEvents.WorldLoadEvent, function(){
+    dmUpdateUnlocks();
 });
 
-Events.on(ResetEvent, function(){
-    restoreDarkMoonUnlocks();
+Events.on(dmUnlockEvents.ResetEvent, function(){
+    dmRestoreUnlocks();
 });
