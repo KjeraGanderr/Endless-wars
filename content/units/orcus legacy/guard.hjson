@@ -9,12 +9,13 @@ mineWalls: true
 mineFloor: true
 flying: true
 buildSpeed: 0.9
-accel: 0.09
-drag: 0.2
+accel: 0.3
+drag: 0.3
 mineSpeed: 4.8
 mineTier: 3
-speed: 3.5
+speed: 5
 rotateSpeed: 8.3
 size: 1.95
 itemCapacity: 30
 outlineColor: "37383d"
+trailLenght: 3
