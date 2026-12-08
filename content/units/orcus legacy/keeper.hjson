@@ -1,0 +1,20 @@
+type: flying
+health: 350
+name: "Keeper"
+  description: "Core unit of the Donjon core. Can build, mine counts with a weapon capable of stunning multiple enemies."
+details: ":> smiley" 
+controller: BuilderAI
+isEnemy: false
+mineWalls: true
+mineFloor: true
+flying: true
+buildSpeed: 1.25
+accel: 0.09
+drag: 0.2
+mineSpeed: 5.5
+mineTier: 3
+speed: 3
+rotateSpeed: 7.5
+size: 3
+itemCapacity: 60
+outlineColor: "37383d"
