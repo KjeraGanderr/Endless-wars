@@ -1,144 +1,54 @@
 
-(function(){
+/*
+ * Dark Moon - Mixed Planet Rules
+ * Mindustry v8 Build 160.8
+ *
+ * Enables Serpulo + Erekir environments and mixed technology
+ * for the Dark Moon campaign planet.
+ */
 
-    var dmTechTree = Packages.mindustry.content.TechTree;
-    var dmPlanets = Packages.mindustry.content.Planets;
-    var dmEvents = Packages.mindustry.game.EventType;
+const darkMoon = Vars.content.planet("dark-moon");
 
-    var dmPlanetName = "dark-moon";
+// Serpulo environment:
+// terrestrial | spores | groundOil | groundWater | oxygen
+//
+// Erekir environment:
+// terrestrial | scorching
+//
+// Combined:
+// terrestrial | spores | scorching | groundOil | groundWater | oxygen
+const mixedEnvironment =
+    Env.terrestrial |
+    Env.spores |
+    Env.scorching |
+    Env.groundOil |
+    Env.groundWater |
+    Env.oxygen;
 
-    var dmBackup = [];
-    var dmSeen = {};
+// Safety check: avoid registering a broken listener if the planet
+// has a different internal name or failed to load.
+if (darkMoon == null) {
+    Log.err("[Dark Moon] Planet 'dark-moon' was not found.");
+} else {
 
-    // ==========================================
-    // TEMPORARY UNLOCKS
-    // ==========================================
+    Events.on(EventType.RulesLoadEvent, event => {
+        const rules = event.rules;
 
-    function dmRestoreUnlocks(){
-
-        for(var i = 0; i < dmBackup.length; i++){
-
-            var entry = dmBackup[i];
-            entry.content.alwaysUnlocked = entry.previous;
+        // Only affect campaign sectors belonging to Dark Moon.
+        if (rules.sector == null || rules.sector.planet != darkMoon) {
+            return;
         }
 
-        dmBackup = [];
-        dmSeen = {};
-    }
+        // The Sun is Mindustry's mixed-technology sentinel.
+        // This makes blocks from Serpulo and Erekir pass the
+        // planet filter in the construction menu.
+        rules.planet = Planets.sun;
 
-    function dmBackupUnlock(content){
+        // Allow units from both planetary environments.
+        rules.env = mixedEnvironment;
 
-        var key = String(content.id);
-
-        if(dmSeen[key]) return;
-
-        dmSeen[key] = true;
-
-        dmBackup.push({
-            content: content,
-            previous: content.alwaysUnlocked
-        });
-    }
-
-    function dmUnlockTree(planet){
-
-        dmTechTree.all.each(function(node){
-
-            var nodePlanet = node.planet;
-
-            if(nodePlanet == null){
-                nodePlanet = dmPlanets.serpulo;
-            }
-
-            if(nodePlanet != planet) return;
-
-            var content = node.content;
-
-            if(content == null) return;
-
-            dmBackupUnlock(content);
-            content.alwaysUnlocked = true;
-        });
-    }
-
-    function dmUpdateUnlocks(){
-
-        var planet = Vars.state.getPlanet();
-
-        if(planet == null) return false;
-        if(String(planet.name) != dmPlanetName) return false;
-
-        dmUnlockTree(dmPlanets.serpulo);
-        dmUnlockTree(dmPlanets.erekir);
-
-        return true;
-    }
-
-    // ==========================================
-    // MIXED TECH
-    // ==========================================
-
-    function dmApplyMixedTech(rules){
-
-        if(rules == null) return false;
-
-        var sector = rules.sector;
-
-        if(sector == null || sector.planet == null){
-            sector = Vars.state.getSector();
-        }
-
-        if(sector == null || sector.planet == null) return false;
-
-        if(String(sector.planet.name) != dmPlanetName) return false;
-
-        rules.attributes.clear();
-        rules.env = Vars.defaultEnv;
-        rules.planet = dmPlanets.sun;
-
-        return true;
-    }
-
-    // ==========================================
-    // EVENTS
-    // ==========================================
-
-    Events.on(dmEvents.WorldLoadBeginEvent, function(){
-        dmRestoreUnlocks();
+        Log.info("[Dark Moon] Mixed rules applied.");
     });
 
-    Events.on(dmEvents.WorldLoadEvent, function(){
-
-        dmUpdateUnlocks();
-        dmApplyMixedTech(Vars.state.rules);
-    });
-
-    Events.on(dmEvents.RulesLoadEvent, function(event){
-
-        dmApplyMixedTech(event.rules);
-    });
-
-    Events.on(dmEvents.PlayEvent, function(){
-
-        dmApplyMixedTech(Vars.state.rules);
-    });
-
-    Events.on(dmEvents.ResetEvent, function(){
-        dmRestoreUnlocks();
-    });
-
-    // ==========================================
-    // IMMEDIATE APPLICATION
-    // ==========================================
-
-    dmUpdateUnlocks();
-
-    var applied = dmApplyMixedTech(Vars.state.rules);
-
-    if(applied){
-        Log.info("[DM] Mixed Tech active. Rules planet: " + Vars.state.rules.planet.name);
-    }else{
-        Log.info("[DM] Loaded outside Dark Moon or sector not ready.");
-    }
-
-})();
+    Log.info("[Dark Moon] Mixed rules listener registered.");
+}
