@@ -6,7 +6,7 @@ details: "real 2: Electric Boogaloo oh my goodness"
 controller: BuilderAI
 isEnemy: false
 mineWalls: true
-mineFloor: true
+mineFloor: false
 flying: true
 buildSpeed: 0.9
 accel: 0.3
@@ -15,7 +15,7 @@ mineSpeed: 4.8
 mineTier: 3
 speed: 5
 rotateSpeed: 8.3
-size: 1.95
+size: 12
 itemCapacity: 30
 outlineColor: "37383d"
 trailLenght: 3
