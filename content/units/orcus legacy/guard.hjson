@@ -1,0 +1,20 @@
+type: flying
+health: 350
+name: "Guard"
+  description: "Core unit of the Keep core. Can build, mine counts with a weapon capable of stunning an enemy."
+details: "real 2: Electric Boogaloo oh my goodness"
+controller: BuilderAI
+isEnemy: false
+mineWalls: true
+mineFloor: true
+flying: true
+buildSpeed: 0.9
+accel: 0.09
+drag: 0.2
+mineSpeed: 4.8
+mineTier: 3
+speed: 3.5
+rotateSpeed: 8.3
+size: 1.95
+itemCapacity: 30
+outlineColor: "37383d"
