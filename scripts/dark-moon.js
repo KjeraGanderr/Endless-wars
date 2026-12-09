@@ -14,6 +14,7 @@ let trackedUnits = [];
 let originalEnvEnabled = [];
 let originalEnvDisabled = [];
 let originalEnvRequired = [];
+let originalUnitAlwaysUnlocked = [];
 
 let trackedBlocks = [];
 let originalAlwaysUnlocked = [];
@@ -100,6 +101,7 @@ Events.on(EventType.ContentInitEvent, () => {
         originalEnvEnabled.push(unit.envEnabled);
         originalEnvDisabled.push(unit.envDisabled);
         originalEnvRequired.push(unit.envRequired);
+        originalUnitAlwaysUnlocked.push(unit.alwaysUnlocked);
     });
 
     Log.info(
@@ -118,13 +120,14 @@ Events.on(EventType.RulesLoadEvent, event => {
         trackedBlocks[i].alwaysUnlocked = originalAlwaysUnlocked[i];
     }
 
-    // Restore original environment restrictions.
+    // Restore original environment restrictions and unlock states.
     for (let i = 0; i < trackedUnits.length; i++) {
         const unit = trackedUnits[i];
 
         unit.envEnabled = originalEnvEnabled[i];
         unit.envDisabled = originalEnvDisabled[i];
         unit.envRequired = originalEnvRequired[i];
+        unit.alwaysUnlocked = originalUnitAlwaysUnlocked[i];
     }
 
     if (
@@ -145,6 +148,19 @@ Events.on(EventType.RulesLoadEvent, event => {
     Log.info(
         "[Dark Moon] Temporarily unlocked @ blocks.",
         unlockedBlocks
+    );
+
+    // Temporarily unlock every unit for production and upgrades.
+    let unlockedUnits = 0;
+
+    for (let i = 0; i < trackedUnits.length; i++) {
+        trackedUnits[i].alwaysUnlocked = true;
+        unlockedUnits++;
+    }
+
+    Log.info(
+        "[Dark Moon] Temporarily unlocked @ unit types.",
+        unlockedUnits
     );
 
     const environment = event.rules.env;
