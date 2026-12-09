@@ -64,7 +64,7 @@
           "graphite/12"
         ]
         liquids: [
-          "slag/0.333333"
+          "slag/0.833333"
         ]
         power: 0
       }
