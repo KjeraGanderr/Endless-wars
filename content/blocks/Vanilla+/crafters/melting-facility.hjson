@@ -40,6 +40,12 @@
       name: scrap-disassembly
       localizedName: "Scrap Disassembly"
       craftTime: 300
+      research: {
+      parent: endless-wars-melting-facility
+      requirements: [
+        tungsten/250
+       graphite/500
+      ]
 
       input: {
         items: [
