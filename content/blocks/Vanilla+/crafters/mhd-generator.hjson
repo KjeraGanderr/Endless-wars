@@ -58,7 +58,7 @@ drawer: {
 jsonRecipes: [
   {
     name: hydrolox
-    localizedName: "Hydrolox Generation"
+    localizedName: "Hydrolox Power Generation"
     craftTime: 60
     research: {
       parent: endless-wars-mhd-generator
@@ -87,7 +87,7 @@ jsonRecipes: [
   }
   {
     name: hypergolic
-    localizedName: "Hypergolic Generation"
+    localizedName: "Hypergolic Power Generation"
     craftTime: 60
     research: {
       parent: endless-wars-mhd-generator
@@ -116,7 +116,7 @@ jsonRecipes: [
   }
   {
     name: ntr
-    localizedName: "Nuclear Thermal Generation"
+    localizedName: "Nuclear Thermal Power Generation"
     craftTime: 300
     research: {
       parent: endless-wars-mhd-generator
