@@ -45,7 +45,8 @@
       requirements: [
         tungsten/250
        graphite/500
-      ]
+       ]
+      }
 
       input: {
         items: [
