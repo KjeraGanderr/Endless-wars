@@ -60,6 +60,12 @@ jsonRecipes: [
     name: hydrolox
     localizedName: "Hydrolox Generation"
     craftTime: 60
+    research: {
+      parent: endless-wars-mhd-generator
+      requirements: [
+        "tungsten/300"
+      ]
+    }
     drawer: {
       type: DrawRegion
       suffix: -hydrolox
@@ -83,6 +89,13 @@ jsonRecipes: [
     name: hypergolic
     localizedName: "Hypergolic Generation"
     craftTime: 60
+    research: {
+      parent: endless-wars-mhd-generator
+      requirements: [
+        "tungsten/400"
+        "oxide/50"
+      ]
+    }
     drawer: {
       type: DrawRegion
       suffix: -hypergolic
@@ -105,16 +118,24 @@ jsonRecipes: [
     name: ntr
     localizedName: "Nuclear Thermal Generation"
     craftTime: 300
+    research: {
+      parent: endless-wars-mhd-generator
+      requirements: [
+        "tungsten/500"
+        "oxide/10"
+        "thorium/200"
+      ]
+    }
     drawer: {
       type: DrawRegion
       suffix: -ntr
     }
     input: {
       items: [
-        "thorium/1"
+        "thorium/2"
       ]
       liquids: [
-        "hydrogen/0.016667"
+        "hydrogen/0.0326667"
       ]
       power: 0
     }
@@ -125,6 +146,7 @@ jsonRecipes: [
     }
   }
 ]
+
 research: chrolkali-electrolyzer
 requirements: [
   "graphite/130"
