@@ -1,4 +1,3 @@
-
 {
   name: "Salinity Gradient Osmosis Generator"
   description: "Generates electricity by using the osmotic pressure difference between water and brine."
@@ -50,7 +49,7 @@
       craftTime: 60
       unlocked: false
       research: {
-        parent: cyan-brine
+        parent: endless-wars-cyan-brine
         requirements: [
           tungsten/250
         ]
@@ -94,7 +93,7 @@
       craftTime: 60
       unlocked: false
       research: {
-        parent: orange-brine
+        parent: endless-wars-orange-brine
         requirements: [
           beryllium/150
         ]
@@ -138,7 +137,7 @@
       craftTime: 60
       unlocked: false
       research: {
-        parent: purple-brine
+        parent: endless-wars-purple-brine
         requirements: [
           graphite/200
         ]
