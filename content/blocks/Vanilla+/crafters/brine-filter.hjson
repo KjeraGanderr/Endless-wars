@@ -27,6 +27,12 @@ jsonRecipes: [
     name: orange-brine-filtration
     localizedName: "Orange Brine Filtration"
     craftTime: 60
+    research: {
+      parent: endless-wars-orange-brine
+      requirements: [
+        beryllium/100
+      ]
+    }
     drawer: {
       type: DrawRegion
       suffix: "-orange"
@@ -46,6 +52,12 @@ jsonRecipes: [
     name: cyan-brine-filtration
     localizedName: "Cyan Brine Filtration"
     craftTime: 60
+    research: {
+      parent: endless-wars-cyan-brine
+      requirements: [
+        beryllium/100
+      ]
+    }
     drawer: {
       type: DrawRegion
       suffix: "-cyan"
@@ -65,6 +77,12 @@ jsonRecipes: [
     name: purple-brine-filtration
     localizedName: "Purple Brine Filtration"
     craftTime: 60
+    research: {
+      parent: endless-wars-purple-brine
+      requirements: [
+        beryllium/100
+      ]
+    }
     drawer: {
       type: DrawRegion
       suffix: "-purple"
@@ -84,6 +102,13 @@ jsonRecipes: [
     name: orange-brine-salt-recovery
     localizedName: "Orange Brine Salt Recovery"
     craftTime: 60
+    research: {
+      parent: endless-wars-orange-brine
+      requirements: [
+        beryllium/100
+        graphite/200
+      ]
+    }
     drawer: {
       type: DrawRegion
       suffix: "-orange-salt"
@@ -103,6 +128,13 @@ jsonRecipes: [
     name: cyan-brine-salt-recovery
     localizedName: "Cyan Brine Salt Recovery"
     craftTime: 60
+    research: {
+      parent: endless-wars-cyan-brine
+      requirements: [
+        beryllium/100
+        graphite/200
+      ]
+    }
     drawer: {
       type: DrawRegion
       suffix: "-cyan-salt"
@@ -122,6 +154,13 @@ jsonRecipes: [
     name: purple-brine-salt-recovery
     localizedName: "Purple Brine Salt Recovery"
     craftTime: 60
+    research: {
+      parent: endless-wars-purple-brine
+      requirements: [
+        beryllium/100
+        graphite/200
+      ]
+    }
     drawer: {
       type: DrawRegion
       suffix: "-purple-salt"
