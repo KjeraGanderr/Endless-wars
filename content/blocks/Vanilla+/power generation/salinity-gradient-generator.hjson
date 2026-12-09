@@ -45,7 +45,7 @@
   jsonRecipes: [
     {
       name: cyan-brine
-      localizedName: "Cyan Brine"
+      localizedName: "Cyan Brine Electrodialysis"
       craftTime: 60
       unlocked: false
       research: {
@@ -89,7 +89,7 @@
 
     {
       name: orange-brine
-      localizedName: "Orange Brine"
+      localizedName: "Orange Brine Electrodialysis"
       craftTime: 60
       unlocked: false
       research: {
@@ -133,7 +133,7 @@
 
     {
       name: purple-brine
-      localizedName: "Purple Brine"
+      localizedName: "Purple Brine Electrodialysis"
       craftTime: 60
       unlocked: false
       research: {
