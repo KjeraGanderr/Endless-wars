@@ -12,19 +12,19 @@ hasItems: true
 liquidCapacity: 80
 itemCapacity: 10
 
-craftTime: 80
-heatRequirement: 5
+craftTime: 180
+heatRequirement: 9
 maxEfficiency: 4
 
 consumes: {
   power: 2.5
 
   items: [
-    graphite/1
+    graphite/3
   ]
 
   liquids: [
-    chlorine/0.1
+    chlorine/0.2
     nitrogen/0.1
   ]
 }
