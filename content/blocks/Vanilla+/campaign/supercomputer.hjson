@@ -10,12 +10,12 @@ range: 480
 
 hasPower: true
 consumes: {
-  power: 8
+  power: 5
 }
 
 category: logic
 buildVisibility: shown 
-researchCostMultiplier: 2.5
+researchCostMultiplier: 0.7
 research: esa
 
 requirements: [
