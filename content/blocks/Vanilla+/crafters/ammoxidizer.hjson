@@ -43,6 +43,7 @@ requirements: [
 
 craftEffect: vapor
 
+
 drawer: {
   type: DrawMulti
   drawers: [
@@ -52,17 +53,17 @@ drawer: {
     }
     {
       type: DrawLiquidRegion
-      drawLiquid: water
+      drawLiquid: chlorine
       suffix: "-chlorine"
     }
     {
       type: DrawLiquidRegion
-      drawLiquid: oil
+      drawLiquid: nitrogen
       suffix: "-nitrogen"
     }
     {
       type: DrawLiquidRegion
-      drawLiquid: slag
+      drawLiquid: cyanogen
       suffix: "-cyanogen"
     }
     {
