@@ -1,0 +1,82 @@
+
+type: HeatCrafter
+name: "Ammoxidizer"
+description: "An amoxidation reactor that produces cyanogen through a sealed high temperature process involving graphite, nitrogen, chlorine and heating."
+size: 3
+health: 970
+
+hasPower: true
+hasLiquids: true
+hasItems: true
+
+liquidCapacity: 80
+itemCapacity: 10
+
+craftTime: 80
+heatRequirement: 5
+maxEfficiency: 4
+
+consumes: {
+  power: 2.5
+
+  items: [
+    graphite/1
+  ]
+
+  liquids: [
+    chlorine/0.1
+    nitrogen/0.1
+  ]
+}
+
+outputLiquid: cyanogen/0.2
+
+category: crafting
+research: chrolkali-electrolyzer
+
+requirements: [
+  silicon/100
+  beryllium/100
+  carbide/50
+  oxide/30
+]
+
+craftEffect: vapor
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: "-bottom"
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: water
+      suffix: "-chlorine"
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: oil
+      suffix: "-nitrogen"
+    }
+    {
+      type: DrawLiquidRegion
+      drawLiquid: slag
+      suffix: "-cyanogen"
+    }
+    {
+      type: DrawHeatInput
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: "-glow"
+      alpha: 0.7
+      glowIntensity: 0.3
+      glowScale: 6
+    }
+  ]
+}
