@@ -10,4 +10,4 @@ And a planned campaign!
 
 
 
-Heavily WIP, will be published once it is playable
+Heavily WIP, will be published once it is playable... Which now, it is! Enjoy.. or try to, beat Version 2 ( ͡° ͜ʖ ͡°)
