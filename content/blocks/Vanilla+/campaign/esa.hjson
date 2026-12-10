@@ -15,7 +15,7 @@ consumes: {
 
 category: effect
 buildVisibility: shown
-researchCostMultiplier: 2.5
+researchCostMultiplier: 0.7
 research: salinity-gradient-generator 
 
 requirements: [
