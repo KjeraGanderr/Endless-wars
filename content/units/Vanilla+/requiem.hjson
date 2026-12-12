@@ -87,8 +87,9 @@ weapons: [
   recoil: 0.5
   shake: 1.5
   layerOffset: -1
-  shootSound: shootBig
-  shootEffect: shootBigSmoke
+  shootSound: shootSpectre
+  shootEffect: shootBig
+  ejectEffect: casing3
   bullet: {
     type: BasicBulletType
     speed: 8
