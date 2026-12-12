@@ -15,12 +15,12 @@ consumes: {
 
 category: effect
 buildVisibility: shown
-researchCostMultiplier: 0.7
+researchCostMultiplier: 0.4
 research: salinity-gradient-generator 
 
 requirements: [
   "beryllium/200"
   "tungsten/150"
   "silicon/250"
-  "surge-alloy/60"
+  "surge-alloy/15"
 ]
