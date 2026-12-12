@@ -67,14 +67,14 @@ weapons: [
       moveRot: -25
       mirror: true
       x: 5
-      y: 1
+      y: 0
     }
   ]
 }
 {
   name: "60mm-ac"
   x: -12
-  y: 15
+  y: 16
   mirror: true
   alternate: true
   rotate: true
