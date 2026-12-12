@@ -22,17 +22,17 @@ mineWalls: true
 mineFloor: true
 drawBuildBeam: false
 mineBeamOffset: 30
-itemCapacity: 100
+itemCapacity: 300
 engineOffset: 28
 engineSize: 8
 weapons: [
   {
-  name: "60mm-ac"
-  x: 6
-  y: 16.5
-  reload: 15
+  name: "shockball-launcher"
+  x: 0
+  y: 33
+  reload: 
   rotate: true
-  rotateSpeed: 3
+  rotateSpeed: 2
   shootY: 5
   mirror: true
   alternate: true
@@ -40,6 +40,43 @@ weapons: [
   recoil: 2
   shake: 3
   layerOffset: -1 
+    bullet: {
+      type: BasicBulletType,
+      lifetime: 0
+      speed: 0
+      damage: 0
+      shootSound: blaster
+      shootEffect: sparkShoot
+      smokeEffect: shootSmallSmoke
+      spawnUnit: shockball
+        minWarmup: 0.9
+         shootY: 3
+         recoil: 0
+         shake: 0
+    }
+  }
+]
+parts: [
+    {
+    type: RegionPart
+    suffix: -blade
+    moveRot: -22
+    mirror: true
+   }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
   {
     name: green-build-weapon
     type: BuildWeapon
