@@ -6,14 +6,14 @@ health: 7200
 memoryCapacity: 4096
 category: logic
 buildVisibility: shown
-researchCostMultiplier: 0.4
+researchCostMultiplier: 0.2
 research: supercomputer
 
 requirements: [
-  "beryllium/1200"
-  "lead/900"
+  "beryllium/430"
+  "lead/300"
   "titanium/600"
-  "silicon/500"
+  "silicon/150"
   "graphite/450"
-  "surge-alloy/100"
+  "surge-alloy/25"
 ]
