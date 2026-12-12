@@ -40,8 +40,8 @@ weapons: [
   mirror: true
   alternate: true
   shootCone: 0
-  recoil: 2
-  shake: 3
+  recoil: 1
+  shake: 1
   layerOffset: -1
 
   bullet: {
@@ -67,7 +67,7 @@ weapons: [
       moveRot: -25
       mirror: true
       x: 5
-      y: 2
+      y: 1
     }
   ]
 }
