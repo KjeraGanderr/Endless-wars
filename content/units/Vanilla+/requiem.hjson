@@ -51,7 +51,7 @@ weapons: [
     damage: 0
     shootSound: blaster
     shootEffect: sparkShoot
-    smokeEffect: shootBigmoke
+    smokeEffect: shootBigSmoke
     spawnUnit: shockball
     minWarmup: 0.9
     shootY: 3
@@ -87,10 +87,8 @@ weapons: [
   recoil: 0.5
   shake: 1.5
   layerOffset: -1
-
-  shootEffect: shootBig
-  smokeEffect: shootBigSmoke
-
+  shootSound: shootBig
+  shootEffect: shootBigSmoke
   bullet: {
     type: BasicBulletType
     speed: 8
