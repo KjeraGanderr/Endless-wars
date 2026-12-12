@@ -14,6 +14,7 @@ speed: 1.4
 accel: 0.5
 drag: 0.4
 rotateSpeed: 2
+rotateMoveFirst: true
 rotateToBuilding: true
 faceTarget: false
 buildSpeed: 3
