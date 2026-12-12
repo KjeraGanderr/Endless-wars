@@ -67,7 +67,7 @@ weapons: [
       moveRot: -25
       mirror: true
       x: 2
-      y: 3
+      y: 4
     }
   ]
 }
