@@ -25,26 +25,20 @@ physics: true
 createWreck: true
 createScorch: true
 deathSound: explosion
-trailColor: 8deebb
+trailLenght: 3
+trailScl: 20
 abilities: [
-{
-   type: MoveEffectAbility
-   x: 0
-   y: 0
-   effectParam: 3
-   interval: 4
-   display: false
-   color: 8deebb
-}
    {
    type: EnergyFieldAbility
     x: 0
     y: 0
     damage: 25
-    reload: 20
-    status: none
-    effectRadius: 8
+    reload: 35
+    status: shocked
+    effectRadius: 10
     sectors: 5
     rotateSpeed: 3
     maxTargets: 10
-    color: 8deebb
+    color: "4da6ff"
+}
+]
