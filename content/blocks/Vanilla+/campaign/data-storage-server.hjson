@@ -6,7 +6,7 @@ health: 7200
 memoryCapacity: 4096
 category: logic
 buildVisibility: shown
-researchCostMultiplier: 0.7
+researchCostMultiplier: 0.4
 research: supercomputer
 
 requirements: [
