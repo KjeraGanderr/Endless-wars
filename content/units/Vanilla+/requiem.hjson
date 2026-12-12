@@ -1,0 +1,102 @@
+
+name: "Requiem"
+description: "A heavy support unit specialized in construction, mining and repair."
+type: flying
+controller: BuilderAI
+hitSize: 64
+isEnemy: true
+flying: true
+lowAltitude: false
+outlineColor: "2d2f39"
+health: 17000
+armor: 13
+speed: 1.1
+accel: 0.1
+drag: 0.08
+rotateSpeed: 2.7
+rotateToBuilding: true
+buildSpeed: 3
+mineSpeed: 3
+mineTier: 4
+mineWalls: true
+mineFloor: true
+drawBuildBeam: false
+mineBeamOffset: 30
+itemCapacity: 100
+engineOffset: 28
+engineSize: 8
+weapons: [
+  {
+  name: "60mm-ac"
+  x: 6
+  y: 16.5
+  reload: 15
+  rotate: true
+  rotateSpeed: 3
+  shootY: 5
+  mirror: true
+  alternate: true
+  shootCone: 0
+  recoil: 2
+  shake: 3
+  layerOffset: -1 
+  {
+    name: green-build-weapon
+    type: BuildWeapon
+    x: 16
+    y: 9.5
+    rotate: true
+    rotateSpeed: 7
+    shootY: 1
+    mirror: true
+    layerOffset: -1
+  }
+
+  {
+    name: erekir-heal-beam
+    type: RepairBeamWeapon
+    x: 12
+    y: 14.5
+    mirror: false
+    rotate: true
+    layerOffset: -1
+    shootY: 1
+    reload: 20
+    beamWidth: 0.7
+    repairSpeed: 3.6
+    fractionRepairSpeed: 0.03
+    targetUnits: true
+    targetBuildings: false
+    autoTarget: true
+    controllable: false
+    bullet: {
+      type: BulletType
+      maxRange: 125
+    }
+  }
+
+  {
+    name: erekir-heal-beam
+    type: RepairBeamWeapon
+    x: -12
+    y: 14.5
+    mirror: false
+    rotate: true
+    laserColor: "66eaff"
+    laserTopColor: "ffffff"
+    layerOffset: -1
+    shootY: 1
+    reload: 20
+    beamWidth: 0.7
+    repairSpeed: 4.6
+    fractionRepairSpeed: 0.05
+    targetUnits: false
+    targetBuildings: true
+    autoTarget: true
+    controllable: false
+    bullet: {
+      type: BulletType
+      maxRange: 130
+    }
+  }
+]
