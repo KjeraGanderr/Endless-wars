@@ -22,7 +22,7 @@ mineTier: 4
 mineWalls: true
 mineFloor: true
 drawBuildBeam: false
-mineBeamOffset: 30
+mineBeamOffset: 26
 itemCapacity: 300
 engineOffset: 22
 engineSize: 8
