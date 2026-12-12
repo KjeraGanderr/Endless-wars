@@ -92,9 +92,9 @@ parts: [
   {
     name: erekir-heal-beam
     type: RepairBeamWeapon
-    x: 12
-    y: 14.5
-    mirror: false
+    x: 14
+    y: -21
+    mirror: true
     rotate: true
     layerOffset: -1
     shootY: 1
