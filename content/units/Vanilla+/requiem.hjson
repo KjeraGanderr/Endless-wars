@@ -66,15 +66,15 @@ weapons: [
       progress: warmup
       moveRot: -25
       mirror: true
-      x: 5
-      y: 0
+      x: 2
+      y: 3
     }
   ]
 }
 {
   name: "60mm-ac"
   x: -12
-  y: 16
+  y: 17
   mirror: true
   alternate: true
   rotate: true
@@ -83,7 +83,7 @@ weapons: [
   shootY: 5
   rotationLimit: 220
   shootCone: 5
-  innacuracy: 5
+  innacuracy: 7
   recoil: 0.5
   shake: 1.5
   layerOffset: -1
