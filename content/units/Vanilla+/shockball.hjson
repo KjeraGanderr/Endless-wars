@@ -12,7 +12,7 @@ hidden: false
 outlineColor: "262c47"
 engineSize: 3
 engineOffset: 4
-rotateSpeed: 3
+rotateSpeed: 4.3
 missileAccelTime: 60
 circleTarget: true
 lowAltitude: true
@@ -25,17 +25,17 @@ physics: true
 createWreck: true
 createScorch: true
 deathSound: explosion
-trailLenght: 3
+trailLenght: 6
 trailScl: 20
 abilities: [
    {
    type: EnergyFieldAbility
     x: 0
     y: 0
-    damage: 25
+    damage: 65
     reload: 35
     status: shocked
-    effectRadius: 10
+    effectRadius: 5
     sectors: 5
     rotateSpeed: 3
     maxTargets: 10
