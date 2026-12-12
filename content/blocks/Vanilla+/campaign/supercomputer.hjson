@@ -15,13 +15,13 @@ consumes: {
 
 category: logic
 buildVisibility: shown 
-researchCostMultiplier: 0.7
+researchCostMultiplier: 0.2
 research: esa
 
 requirements: [
   "beryllium/250"
-  "lead/200"
+  "lead/150"
   "silicon/300"
   "oxide/100"
-  "surge-alloy/80"
+  "surge-alloy/10"
 ]
