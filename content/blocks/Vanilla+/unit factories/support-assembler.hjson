@@ -25,6 +25,14 @@ plans: [
     requirements: [
       "endless-wars-chime/6"
       "tungsten-wall-large/10"
+      ]
+     }
+     {
+    unit: requiem
+    time: 10800
+    requirements: [
+     "endless-wars-aria/6"
+     "carbide-wall-large/20"
     ]
   }
 ]
