@@ -74,7 +74,7 @@ weapons: [
 {
   name: "60mm-ac"
   x: -12
-  y: 13
+  y: 15
   mirror: true
   alternate: true
   rotate: true
