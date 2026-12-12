@@ -64,29 +64,16 @@ parts: [
     mirror: true
    }
 ]
-
-
-
-
-
-
-
-
-
-
-
-
-
   {
     name: green-build-weapon
     type: BuildWeapon
-    x: 16
-    y: 9.5
+    x: 5.5
+    y: 7
     rotate: true
-    rotateSpeed: 7
-    shootY: 1
+    rotateSpeed: 5
+    shootY: 2
     mirror: true
-    layerOffset: -1
+    layerOffset: 1
   }
 
   {
@@ -96,7 +83,7 @@ parts: [
     y: -21
     mirror: true
     rotate: true
-    layerOffset: -1
+    layerOffset: 1
     shootY: 1
     reload: 20
     beamWidth: 0.7
@@ -115,13 +102,13 @@ parts: [
   {
     name: erekir-heal-beam
     type: RepairBeamWeapon
-    x: -12
-    y: 14.5
+    x: 11
+    y: 13
     mirror: false
     rotate: true
     laserColor: "66eaff"
     laserTopColor: "ffffff"
-    layerOffset: -1
+    layerOffset: 1
     shootY: 1
     reload: 20
     beamWidth: 0.7
