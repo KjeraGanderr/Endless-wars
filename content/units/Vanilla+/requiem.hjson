@@ -14,7 +14,7 @@ speed: 1.4
 accel: 0.5
 drag: 0.4
 rotateSpeed: 2
-rotateMoveFirst: true
+omniMovement: false 
 rotateToBuilding: true
 faceTarget: false
 buildSpeed: 3
@@ -32,7 +32,7 @@ weapons: [
 {
   name: "shockball-launcher"
   x: 0
-  y: 27
+  y: 25
   reload: 780
   rotate: true
   rotateSpeed: 2
@@ -64,24 +64,24 @@ weapons: [
       type: RegionPart
       suffix: "-blade"
       progress: warmup
-      moveRot: 10
+      moveRot: -25
       mirror: true
-      x: 6
-      y: 3
+      x: 5
+      y: 2
     }
   ]
 }
 {
   name: "60mm-ac"
   x: -12
-  y: 11
+  y: 13
   mirror: true
   alternate: true
   rotate: true
   rotateSpeed: 3
   reload: 10
   shootY: 5
-  rotationLimit: 90
+  rotationLimit: 220
   shootCone: 5
   innacuracy: 5
   recoil: 0.5
@@ -93,14 +93,14 @@ weapons: [
     type: BasicBulletType
     speed: 8
     damage: 64
-    lifetime: 32
+    lifetime: 42
     width: 9
     height: 14
     collidesAir: true
     collidesGround: true
     pierce: false
-    hitEffect: hitBulletSmall
-    despawnEffect: hitBulletSmall
+    hitEffect: hitBulletBig
+    despawnEffect: hitBulletBig
   }
 }
   {
