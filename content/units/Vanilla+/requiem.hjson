@@ -3,7 +3,7 @@ name: "Requiem"
 description: "A heavy support unit specialized in construction, mining and repair."
 type: flying
 controller: BuilderAI
-hitSize: 64
+hitSize: 60
 isEnemy: true
 flying: true
 lowAltitude: false
@@ -12,9 +12,10 @@ health: 17000
 armor: 13
 speed: 1.1
 accel: 0.1
-drag: 0.08
-rotateSpeed: 2.7
+drag: 0.3
+rotateSpeed: 2.6
 rotateToBuilding: true
+rotateToTarget: false
 buildSpeed: 3
 mineSpeed: 3
 mineTier: 4
@@ -23,13 +24,14 @@ mineFloor: true
 drawBuildBeam: false
 mineBeamOffset: 30
 itemCapacity: 300
-engineOffset: 28
+engineOffset: 22
 engineSize: 8
+trailLenght: 8
 weapons: [
   {
   name: "shockball-launcher"
   x: 0
-  y: 33
+  y: 27
   reload: 780
   rotate: true
   rotateSpeed: 2
@@ -59,6 +61,8 @@ parts: [
     suffix: -blade
     moveRot: -22
     mirror: true
+    x: 6
+    y: 3
    }
 ]
 }
@@ -103,7 +107,7 @@ parts: [
     type: RepairBeamWeapon
     x: 11
     y: 13
-    mirror: false
+    mirror: true
     rotate: true
     laserColor: "66eaff"
     laserTopColor: "ffffff"
