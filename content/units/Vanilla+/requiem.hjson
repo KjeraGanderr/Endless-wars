@@ -28,7 +28,7 @@ engineOffset: 22
 engineSize: 8
 trailLenght: 8
 weapons: [
-  {
+{
   name: "shockball-launcher"
   x: 0
   y: 27
@@ -41,31 +41,34 @@ weapons: [
   shootCone: 0
   recoil: 2
   shake: 3
-  layerOffset: -1 
-    bullet: {
-      type: BasicBulletType,
-      lifetime: 0
-      speed: 0
-      damage: 0
-      shootSound: blaster
-      shootEffect: sparkShoot
-      smokeEffect: shootSmallSmoke
-      spawnUnit: shockball
-        minWarmup: 0.9
-         shootY: 3
-         recoil: 0
-         shake: 0
-parts: [
+  layerOffset: -1
+
+  bullet: {
+    type: BasicBulletType
+    lifetime: 0
+    speed: 0
+    damage: 0
+    shootSound: blaster
+    shootEffect: sparkShoot
+    smokeEffect: shootSmallSmoke
+    spawnUnit: shockball
+    minWarmup: 0.9
+    shootY: 3
+    recoil: 0
+    shake: 0
+  }
+
+  parts: [
     {
-    type: RegionPart
-    name: "shockball-launcher-blade"
-    moveRot: -22
-    mirror: true
-    x: 6
-    y: 3
-   }
-]
-}
+      type: RegionPart
+      suffix: "-blade"
+      progress: warmup
+      moveRot: -22
+      mirror: true
+      x: 6
+      y: 3
+    }
+  ]
 }
   {
     name: green-build-weapon
