@@ -4,7 +4,7 @@ type: UnitAssembler
 health: 4500
 size: 5
 
-areaSize: 11
+areaSize: 13
 
 consumes: {
   power: 4.5
