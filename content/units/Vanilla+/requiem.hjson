@@ -15,7 +15,7 @@ accel: 0.2
 drag: 0.7
 rotateSpeed: 2.6
 rotateToBuilding: true
-rotateToTarget: false
+faceTarget: false
 buildSpeed: 3
 mineSpeed: 3
 mineTier: 4
