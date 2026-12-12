@@ -70,6 +70,39 @@ weapons: [
     }
   ]
 }
+{
+  name: 60mm-ac
+  x: -13
+  y: 15
+  mirror: true
+  alternate: true
+  rotate: true
+  rotateSpeed: 3
+  reload: 8
+  shootY: 5
+  shootCone: 4
+  recoil: 2
+  shake: 1.5
+  layerOffset: 1
+
+  shootSound: shootBig
+  shootEffect: shootSmall
+  smokeEffect: shootSmallSmoke
+
+  bullet: {
+    type: BasicBulletType
+    speed: 8
+    damage: 32
+    lifetime: 24
+    width: 8
+    height: 13
+    collidesAir: true
+    collidesGround: true
+    pierce: false
+    hitEffect: hitBulletSmall
+    despawnEffect: hitBulletSmall
+  }
+}
   {
     name: green-build-weapon
     type: BuildWeapon
