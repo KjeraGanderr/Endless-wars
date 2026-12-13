@@ -3,6 +3,6 @@ name: Cyan Brine
 description: "A cold, ion-rich brine suitable for advanced industrial processes and reverse electrodialysis."
 color: 7d8e9a
 gas: false
-temperature: 0.08
+temperature: 0.52
 research: orange-brine
 hidden: false
