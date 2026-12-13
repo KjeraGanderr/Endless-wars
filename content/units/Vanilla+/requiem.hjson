@@ -66,8 +66,8 @@ weapons: [
       progress: warmup
       moveRot: -25
       mirror: true
-      x: 2
-      y: 4
+      x: 4
+      y: 3
     }
   ]
 }
