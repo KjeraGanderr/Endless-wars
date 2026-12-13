@@ -1,4 +1,4 @@
-type: material
+type: item
 name: "Nickel"
 description: "A metallic resource used in corrosion-resistant alloys and advanced industrial materials."
 color: "a6a69a"
