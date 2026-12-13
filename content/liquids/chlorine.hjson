@@ -3,7 +3,7 @@ name: "Chlorine"
 description: "A highly reactive and oxidant gas that can be used in weapons, manufacturing and power generation."
 color: "84ad62"
 gas: true
-temperature: 0.3
+temperature: 0.5
 viscosity: 0.35
 heatCapacity: 0.2
 flammability: 0.4
