@@ -1,10 +1,10 @@
-type: Liquid
-name: Deuterium
+type: liquid 
+name: "Deuterium"
 description: "A heavy hydrogen isotope processed for use in fusion reactors."
-color: "6cc9e8"
+color: "d5e4ff"
 gas: true
-temperature: 0.15
-viscosity: 0.35
+temperature: 0.4
+viscosity: 0.1
 heatCapacity: 0.2
-flammability: 0
+flammability: 0.2
 explosiveness: 0
