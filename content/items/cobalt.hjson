@@ -1,4 +1,4 @@
-type: material
+type: item
 name: "Cobalt"
 description: "A metallic resource used in specialized alloys and advanced energy-storage materials."
 color: "426b9c"
