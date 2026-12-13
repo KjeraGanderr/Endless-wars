@@ -15,8 +15,8 @@ requirements: [
 "silicon/4200"
 "graphite/4500"
 "surge-alloy/150"
-  }
-]
+  ]
+}
 requirements: [
   "beryllium/430"
   "lead/300"
