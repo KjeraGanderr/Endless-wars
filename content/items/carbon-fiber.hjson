@@ -1,4 +1,4 @@
-type: material
+type: item
 name: "Carbon Fiber"
 description: "A lightweight composite material used in advanced structures and specialized components."
 color: "343b43"
