@@ -1,4 +1,4 @@
-type: material
+type: item
 name: "Bauxite"
 description: "An aluminum-rich mineral resource used to produce lightweight industrial alloys."
 color: "b86b43"
