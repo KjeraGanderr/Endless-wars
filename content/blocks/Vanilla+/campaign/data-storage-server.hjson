@@ -6,9 +6,17 @@ health: 7200
 memoryCapacity: 4096
 category: logic
 buildVisibility: shown
-researchCostMultiplier: 0.2
-research: supercomputer
-
+research: {
+parent: esa
+requirements: [ 
+"beryllium/10430"
+"lead/3200"
+"titanium/5380"
+"silicon/4200"
+"graphite/4500"
+"surge-alloy/150"
+  }
+]
 requirements: [
   "beryllium/430"
   "lead/300"
