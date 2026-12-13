@@ -1,10 +1,10 @@
-type: Liquid
-name: Tritium
+type: liquid
+name: "Tritium"
 description: "A scarce hydrogen isotope used as high-energy fusion fuel."
 color: "c58cff"
 gas: true
-temperature: 0.2
-viscosity: 0.4
+temperature: 0.5
+viscosity: 0
 heatCapacity: 0.2
-flammability: 0
+flammability: 0.3
 explosiveness: 0
