@@ -1,4 +1,4 @@
-type: material
+type: item
 name: "Lithium"
 description: "A lightweight mineral resource used in advanced batteries and energy-storage systems."
 color: "c4a8c9"
