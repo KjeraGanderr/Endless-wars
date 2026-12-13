@@ -22,8 +22,8 @@ requirements: [
 "tungsten/3200"
 "silicon/4200"
 "surge-alloy/75"
-  }
-]
+  ]
+}
  
 
 requirements: [
