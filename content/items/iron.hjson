@@ -1,4 +1,4 @@
-type: material
+type: item
 name: "Iron"
 description: "A common metallic resource used in steel production and industrial components."
 color: "a66d50"
