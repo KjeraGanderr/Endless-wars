@@ -1,10 +1,10 @@
 type: Liquid
 name: "Chlorine"
 description: "A highly reactive and oxidant gas that can be used in weapons, manufacturing and power generation."
-color: "
+color: "84ad62"
 gas: true
 temperature: 0.3
 viscosity: 0.35
 heatCapacity: 0.2
 flammability: 0.4
-explosiveness: 0.1
+explosiveness: 0.3
