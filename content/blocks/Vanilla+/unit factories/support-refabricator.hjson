@@ -3,7 +3,7 @@ description: "Upgrades Chimes into Aria support aircraft."
 type: Reconstructor
 health: 480
 size: 3
-
+regionSuffix: "-dark"
 constructTime: 2700
 
 upgrades: [
