@@ -3,7 +3,7 @@ description: "Constructs light aerial support units. Requires power to operate."
 type: UnitFactory
 health: 350
 size: 3
-
+regionSuffix: "-dark"
 consumes: {
   power: 1.5
 }
