@@ -45,7 +45,8 @@ weapons: [
       smokeEffect: shootBigSmoke
       hitEffect: hitBulletBig
       despawnEffect: hitBulletBig
-  }
+   }
+   }
 ]
 
 parts: [
