@@ -47,3 +47,76 @@ weapons: [
       despawnEffect: hitBulletBig
   }
 ]
+
+parts: [
+  // Rear fins
+  {
+    type: RegionPart
+    name: "umbrii-fin3"
+    mirror: true
+    under: true
+    layerOffset: -0.01
+
+    x: 9
+    y: -9
+
+    moveRot: 3
+    moveY: 0.2
+
+    clampProgress: false
+    progress: {
+      type: time
+      op: sin
+      scl: 90
+      mag: 1
+    }
+  }
+
+  // Centerline fins
+  {
+    type: RegionPart
+   name: "umbrii-fin2"
+    mirror: true
+    under: true
+    layerOffset: -0.01
+
+    x: 10
+    y: 0
+
+    moveRot: 2.5
+    moveY: 0.15
+
+    clampProgress: false
+    progress: {
+      type: time
+      op: sin
+      offset: 30
+      scl: 90
+      mag: 1
+    }
+  }
+
+  // Forward fins
+  {
+    type: RegionPart
+        name: "umbrii-fin1"
+    mirror: true
+    under: true
+    layerOffset: -0.01
+
+    x: 9
+    y: 10
+
+    moveRot: 3
+    moveY: 0.2
+
+    clampProgress: false
+    progress: {
+      type: time
+      op: sin
+      offset: 60
+      scl: 90
+      mag: 1
+    }
+  }
+]
