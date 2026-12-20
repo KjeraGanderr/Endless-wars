@@ -65,7 +65,7 @@ parts: [
     moveRot: 10
     clampProgress: false
     progress: {
-      type: 0
+      type: life
       op: sin
       scl: 240
       mag: 1
@@ -85,7 +85,7 @@ parts: [
     moveRot: -10
     clampProgress: false
     progress: {
-      type: 0
+      type: life
       op: sin
       scl: 240
       mag: 1
@@ -105,7 +105,7 @@ parts: [
     moveRot: 10
     clampProgress: false
     progress: {
-      type: 0
+      type: life
       op: sin
       offset: 45
       scl: 240
@@ -126,7 +126,7 @@ parts: [
     moveRot: -10
     clampProgress: false
     progress: {
-      type: 0
+      type: life
       op: sin
       offset: 45
       scl: 240
@@ -147,7 +147,7 @@ parts: [
     moveRot: 10
     clampProgress: false
     progress: {
-      type: 0
+      type: life
       op: sin
       offset: 90
       scl: 240
@@ -168,7 +168,7 @@ parts: [
     moveRot: -10
     clampProgress: false
     progress: {
-      type: 0
+      type: life
       op: sin
       offset: 90
       scl: 240
