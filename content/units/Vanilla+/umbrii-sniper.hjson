@@ -67,7 +67,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, scl: 60, mag: 1}
+        {op: sin, scl: 50, mag: 1}
       ]
     }
   }
@@ -88,7 +88,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, scl: 60, mag: 1}
+        {op: sin, scl: 50, mag: 1}
       ]
     }
   }
@@ -109,7 +109,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, offset: 45, scl: 60, mag: 1}
+        {op: sin, offset: 45, scl: 50, mag: 1}
       ]
     }
   }
@@ -130,7 +130,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, offset: 45, scl: 60, mag: 1}
+        {op: sin, offset: 45, scl: 50, mag: 1}
       ]
     }
   }
@@ -151,7 +151,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, offset: 90, scl: 60, mag: 1}
+        {op: sin, offset: 90, scl: 50, mag: 1}
       ]
     }
   }
@@ -172,7 +172,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, offset: 90, scl: 60, mag: 1}
+        {op: sin, offset: 90, scl: 50, mag: 1}
       ]
     }
   }
