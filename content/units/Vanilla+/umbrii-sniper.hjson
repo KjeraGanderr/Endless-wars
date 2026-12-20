@@ -50,7 +50,6 @@ weapons: [
 ]
 
     
-
 parts: [
   // Rear fins - Right
   {
@@ -65,20 +64,13 @@ parts: [
     moveRot: 10
     clampProgress: false
     progress: {
-  type: time
-  operations: [
-    {
-      op: mul
-      amount: 0
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, scl: 60, mag: 1}
+      ]
     }
-    {
-      op: sin
-      scl: 60
-      mag: 1
-    }
-  ]
-}
-    }
+  }
 
   // Rear fins - Left
   {
@@ -93,10 +85,11 @@ parts: [
     moveRot: -10
     clampProgress: false
     progress: {
-      type: life
-      op: sin
-      scl: 240
-      mag: 1
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, scl: 60, mag: 1}
+      ]
     }
   }
 
@@ -113,11 +106,11 @@ parts: [
     moveRot: 10
     clampProgress: false
     progress: {
-      type: life
-      op: sin
-      offset: 45
-      scl: 240
-      mag: 1
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, offset: 45, scl: 60, mag: 1}
+      ]
     }
   }
 
@@ -134,11 +127,11 @@ parts: [
     moveRot: -10
     clampProgress: false
     progress: {
-      type: life
-      op: sin
-      offset: 45
-      scl: 240
-      mag: 1
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, offset: 45, scl: 60, mag: 1}
+      ]
     }
   }
 
@@ -155,11 +148,11 @@ parts: [
     moveRot: 10
     clampProgress: false
     progress: {
-      type: life
-      op: sin
-      offset: 90
-      scl: 240
-      mag: 1
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, offset: 90, scl: 60, mag: 1}
+      ]
     }
   }
 
@@ -176,11 +169,11 @@ parts: [
     moveRot: -10
     clampProgress: false
     progress: {
-      type: life
-      op: sin
-      offset: 90
-      scl: 240
-      mag: 1
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, offset: 90, scl: 60, mag: 1}
+      ]
     }
   }
 ]
