@@ -50,23 +50,24 @@ weapons: [
 ]
 
     
+
 parts: [
   // Rear fins - Right
   {
     type: RegionPart
     name: "endless-wars-umbrii-fin3-r"
     mirror: false
-    outline: false
+    outline: true
     under: true
     layerOffset: -0.01
-    x: 9
+    x: 10
     y: -9
-    moveRot: 2.5
+    moveRot: 10
     clampProgress: false
     progress: {
-      type: time
+      type: 0
       op: sin
-      scl: 180
+      scl: 240
       mag: 1
     }
   }
@@ -76,17 +77,17 @@ parts: [
     type: RegionPart
     name: "endless-wars-umbrii-fin3-l"
     mirror: false
-    outline: false
+    outline: true
     under: true
     layerOffset: -0.01
-    x: -9
+    x: -10
     y: -9
-    moveRot: -2.5
+    moveRot: -10
     clampProgress: false
     progress: {
-      type: time
+      type: 0
       op: sin
-      scl: 180
+      scl: 240
       mag: 1
     }
   }
@@ -96,18 +97,18 @@ parts: [
     type: RegionPart
     name: "endless-wars-umbrii-fin2-r"
     mirror: false
-    outline: false
+    outline: true
     under: true
     layerOffset: -0.01
-    x: 10
+    x: 11
     y: 0
-    moveRot: 2
+    moveRot: 10
     clampProgress: false
     progress: {
-      type: time
+      type: 0
       op: sin
       offset: 45
-      scl: 180
+      scl: 240
       mag: 1
     }
   }
@@ -117,18 +118,18 @@ parts: [
     type: RegionPart
     name: "endless-wars-umbrii-fin2-l"
     mirror: false
-    outline: false
+    outline: true
     under: true
     layerOffset: -0.01
-    x: -10
+    x: -11
     y: 0
-    moveRot: -2
+    moveRot: -10
     clampProgress: false
     progress: {
-      type: time
+      type: 0
       op: sin
       offset: 45
-      scl: 180
+      scl: 240
       mag: 1
     }
   }
@@ -138,18 +139,18 @@ parts: [
     type: RegionPart
     name: "endless-wars-umbrii-fin1-r"
     mirror: false
-    outline: false
+    outline: true
     under: true
     layerOffset: -0.01
-    x: 9
+    x: 10
     y: 10
-    moveRot: 2.5
+    moveRot: 10
     clampProgress: false
     progress: {
-      type: time
+      type: 0
       op: sin
       offset: 90
-      scl: 180
+      scl: 240
       mag: 1
     }
   }
@@ -159,18 +160,18 @@ parts: [
     type: RegionPart
     name: "endless-wars-umbrii-fin1-l"
     mirror: false
-    outline: false
+    outline: true
     under: true
     layerOffset: -0.01
-    x: -9
+    x: -10
     y: 10
-    moveRot: -2.5
+    moveRot: -10
     clampProgress: false
     progress: {
-      type: time
+      type: 0
       op: sin
       offset: 90
-      scl: 180
+      scl: 240
       mag: 1
     }
   }
