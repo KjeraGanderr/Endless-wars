@@ -1,5 +1,5 @@
 type: hover
-health: 3500
+health: 3000
 name: "Umbrii (Sniper Configuration)"
 description: "A multi-purpose T3 hovertank with various weapon configurations. Version equipped with sniper cannon."
 controller: GroundAI
@@ -48,51 +48,54 @@ weapons: [
    }
    }
 ]
-
 parts: [
   // Rear fins
   {
     type: RegionPart
     name: "umbrii-fin3"
+
     mirror: true
+    outline: false
     under: true
     layerOffset: -0.01
 
     x: 9
     y: -9
 
-    moveRot: 3
-    moveY: 0.2
+    rotation: 0
+    moveRot: 2.5
 
     clampProgress: false
     progress: {
       type: time
       op: sin
-      scl: 90
+      scl: 180
       mag: 1
     }
   }
 
-  // Centerline fins
+  // Center fins
   {
     type: RegionPart
-   name: "umbrii-fin2"
+    name: "umbrii-fin2"
+
     mirror: true
+    outline: false
     under: true
     layerOffset: -0.01
 
     x: 10
     y: 0
 
-    moveRot: 2.5
-    moveY: 0.15
+    rotation: 0
+    moveRot: 2
 
     clampProgress: false
     progress: {
       type: time
       op: sin
-      offset: 30
-      scl: 90
+      offset: 45
+      scl: 180
       mag: 1
     }
   }
@@ -100,23 +103,25 @@ parts: [
   // Forward fins
   {
     type: RegionPart
-        name: "umbrii-fin1"
+    name: "umbrii-fin1"
+
     mirror: true
+    outline: false
     under: true
     layerOffset: -0.01
 
     x: 9
     y: 10
 
-    moveRot: 3
-    moveY: 0.2
+    rotation: 0
+    moveRot: 2.5
 
     clampProgress: false
     progress: {
       type: time
       op: sin
-      offset: 60
-      scl: 90
+      offset: 90
+      scl: 180
       mag: 1
     }
   }
