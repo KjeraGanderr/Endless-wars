@@ -65,12 +65,20 @@ parts: [
     moveRot: 10
     clampProgress: false
     progress: {
-      type: life
+  type: time
+  operations: [
+    {
+      op: mul
+      amount: 0
+    }
+    {
       op: sin
-      scl: 240
+      scl: 60
       mag: 1
     }
-  }
+  ]
+}
+    }
 
   // Rear fins - Left
   {
