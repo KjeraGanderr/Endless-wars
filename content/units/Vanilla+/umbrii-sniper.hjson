@@ -48,24 +48,20 @@ weapons: [
    }
    }
 ]
+
+    
 parts: [
-  // Rear fins
+  // Rear fins - Right
   {
     type: RegionPart
-    name: "umbrii-fin3"
-    
-    mirror: true
-    turretShading: true
+    name: "endless-wars-umbrii-fin3-r"
+    mirror: false
     outline: false
     under: true
     layerOffset: -0.01
-
     x: 9
     y: -9
-
-    rotation: 0
     moveRot: 2.5
-
     clampProgress: false
     progress: {
       type: time
@@ -75,23 +71,37 @@ parts: [
     }
   }
 
-  // Center fins
+  // Rear fins - Left
   {
     type: RegionPart
-    name: "umbrii-fin2"
-
-    mirror: true
-    turretShading: true
+    name: "endless-wars-umbrii-fin3-l"
+    mirror: false
     outline: false
     under: true
     layerOffset: -0.01
+    x: -9
+    y: -9
+    moveRot: -2.5
+    clampProgress: false
+    progress: {
+      type: time
+      op: sin
+      scl: 180
+      mag: 1
+    }
+  }
 
+  // Center fins - Right
+  {
+    type: RegionPart
+    name: "endless-wars-umbrii-fin2-r"
+    mirror: false
+    outline: false
+    under: true
+    layerOffset: -0.01
     x: 10
     y: 0
-
-    rotation: 0
     moveRot: 2
-
     clampProgress: false
     progress: {
       type: time
@@ -102,23 +112,59 @@ parts: [
     }
   }
 
-  // Forward fins
+  // Center fins - Left
   {
     type: RegionPart
-    name: "umbrii-fin1"
-
-    mirror: true
-    turretShading: true
+    name: "endless-wars-umbrii-fin2-l"
+    mirror: false
     outline: false
     under: true
     layerOffset: -0.01
+    x: -10
+    y: 0
+    moveRot: -2
+    clampProgress: false
+    progress: {
+      type: time
+      op: sin
+      offset: 45
+      scl: 180
+      mag: 1
+    }
+  }
 
+  // Forward fins - Right
+  {
+    type: RegionPart
+    name: "endless-wars-umbrii-fin1-r"
+    mirror: false
+    outline: false
+    under: true
+    layerOffset: -0.01
     x: 9
     y: 10
-
-    rotation: 0
     moveRot: 2.5
+    clampProgress: false
+    progress: {
+      type: time
+      op: sin
+      offset: 90
+      scl: 180
+      mag: 1
+    }
+  }
 
+  // Forward fins - Left
+  {
+    type: RegionPart
+    name: "endless-wars-umbrii-fin1-l"
+    mirror: false
+    outline: false
+    under: true
+    layerOffset: -0.01
+    x: -9
+    y: 10
+    moveRot: -2.5
     clampProgress: false
     progress: {
       type: time
