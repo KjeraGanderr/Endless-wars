@@ -65,53 +65,53 @@ weapons: [
       despawnEffect: hitBulletColor
     }
   }
+{
+  name: "voidii-laser"
+  x: 0
+  y: -4
 
-  {
-    name: "voidii-laser"
-    x: 0
-    y: -4
-    mirror: false
-    rotate: true
-    rotateSpeed: 3
-    reload: 1
-    continuous: true
-    cooldownTime: 30
-    shake: 0
-    recoil: 0
-    targetAir: true
-    targetGround: false
-    layerOffset: 0.01
-    bullet: {
-      type: ContinuousLaserBulletType
-      damage: 3.75
-      damageInterval: 5
+  mirror: false
+  rotate: true
+  rotateSpeed: 3
 
-      length: 144
-      lifetime: 16
-      width: 4
-      drawSize: 180
+  controllable: false
+  autoTarget: true
+  aiControllable: true
 
-      collidesAir: true
-      collidesGround: false
+  continuous: true
+  alwaysContinuous: true
 
-      status: burning
-      statusDuration: 120
+  reload: 1
+  shootCone: 30
+  aimChangeSpeed: 0.9
 
-      colors: [
-        FF4D4D
-        FF4D4D
-        FF9999
-        FFFFFF
-      ]
+  cooldownTime: 30
+  shake: 0
+  recoil: 0
+  layerOffset: 0.01
 
-      hitColor: FF4D4D
-      lightColor: FF4D4D
-      lightOpacity: 0.7
-      lightStroke: 25
-    }
+  bullet: {
+    type: PointLaserBulletType
+
+    damage: 3.75
+    damageInterval: 5
+
+    lifetime: 20
+    maxRange: 144
+
+    collidesAir: true
+    collidesGround: false
+
+    color: FF4D4D
+    hitColor: FF4D4D
+
+    beamEffectSize: 3.5
+    beamEffectInterval: 3
+    oscScl: 2
+    oscMag: 0.3
   }
+}
 ]
-
 parts: [
   // Forward fins
   {
