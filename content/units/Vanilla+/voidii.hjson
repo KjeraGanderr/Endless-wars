@@ -17,7 +17,7 @@ rotateSpeed: 6
 outlineColor: "32323a"
 weapons: [
   {
-    name: voidii-blaster
+    name: "voidii-blaster"
     x: 5
     y: -2
     mirror: true
@@ -67,7 +67,7 @@ weapons: [
   }
 
   {
-    name: voidii-laser
+    name: "voidii-laser"
     x: 0
     y: -4
     mirror: false
@@ -156,8 +156,8 @@ parts: [
   {
     type: RegionPart
     name: endless-wars-voidii-fin2-r
-    x: 7
-    y: -6
+    x: 6
+    y: -5
     mirror: false
     outline: true
     under: true
@@ -168,7 +168,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, scl: 25, mag: 1, offset: 90}
+        {op: sin, scl: 20, mag: 1, offset: 90}
       ]
     }
   }
@@ -176,8 +176,8 @@ parts: [
   {
     type: RegionPart
     name: endless-wars-voidii-fin2-l
-    x: -7
-    y: -6
+    x: -6
+    y: -5
     mirror: false
     outline: true
     under: true
@@ -188,7 +188,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, scl: 25, mag: 1, offset: 90}
+        {op: sin, scl: 20, mag: 1, offset: 90}
       ]
     }
   }
