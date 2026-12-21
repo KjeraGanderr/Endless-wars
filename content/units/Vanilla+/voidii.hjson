@@ -13,7 +13,7 @@ shadowElevation: 0.1
 speed: 1.8
 accel: 0.09
 drag: 0.09
-rotateSpeed: 5
+rotateSpeed: 6
 outlineColor: "32323a"
 weapons: [
   {
@@ -112,11 +112,12 @@ weapons: [
 ]
 
 parts: [
+  // Forward fins
   {
     type: RegionPart
     name: endless-wars-voidii-fin1-r
     x: 8
-    y: -7
+    y: 0
     mirror: false
     outline: true
     under: true
@@ -136,7 +137,7 @@ parts: [
     type: RegionPart
     name: endless-wars-voidii-fin1-l
     x: -8
-    y: -7
+    y: 0
     mirror: false
     outline: true
     under: true
@@ -151,12 +152,12 @@ parts: [
       ]
     }
   }
-
+// Rear fins
   {
     type: RegionPart
     name: endless-wars-voidii-fin2-r
-    x: 9
-    y: 0
+    x: 7
+    y: -6
     mirror: false
     outline: true
     under: true
@@ -167,7 +168,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, scl: 30, mag: 1, offset: 90}
+        {op: sin, scl: 25, mag: 1, offset: 90}
       ]
     }
   }
@@ -175,8 +176,8 @@ parts: [
   {
     type: RegionPart
     name: endless-wars-voidii-fin2-l
-    x: -9
-    y: 0
+    x: -7
+    y: -6
     mirror: false
     outline: true
     under: true
@@ -187,7 +188,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, scl: 30, mag: 1, offset: 90}
+        {op: sin, scl: 25, mag: 1, offset: 90}
       ]
     }
   }
