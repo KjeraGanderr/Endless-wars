@@ -76,7 +76,7 @@ weapons: [
     reload: 1
     continuous: true
     cooldownTime: 30
-
+    shake: 0
     targetAir: true
     targetGround: false
     layerOffset: 0.01
