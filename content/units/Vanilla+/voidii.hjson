@@ -28,7 +28,7 @@ weapons: [
     layerOffset: 0.01
     targetAir: false
     targetGround: true
-
+   
     shoot: {
       type: ShootSpread
       shots: 4
@@ -77,6 +77,7 @@ weapons: [
     continuous: true
     cooldownTime: 30
     shake: 0
+    recoil: 0
     targetAir: true
     targetGround: false
     layerOffset: 0.01
