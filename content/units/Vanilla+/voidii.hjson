@@ -115,8 +115,8 @@ parts: [
   {
     type: RegionPart
     name: endless-wars-voidii-fin1-r
-    x: 5
-    y: -5
+    x: 8
+    y: -7
     mirror: false
     outline: true
     under: true
@@ -127,7 +127,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, scl: 45, mag: 1}
+        {op: sin, scl: 30, mag: 1}
       ]
     }
   }
@@ -135,8 +135,8 @@ parts: [
   {
     type: RegionPart
     name: endless-wars-voidii-fin1-l
-    x: -5
-    y: -5
+    x: -8
+    y: -7
     mirror: false
     outline: true
     under: true
@@ -147,7 +147,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, scl: 45, mag: 1}
+        {op: sin, scl: 30, mag: 1}
       ]
     }
   }
@@ -155,7 +155,7 @@ parts: [
   {
     type: RegionPart
     name: endless-wars-voidii-fin2-r
-    x: 5
+    x: 9
     y: 0
     mirror: false
     outline: true
@@ -167,7 +167,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, scl: 45, mag: 1, offset: 90}
+        {op: sin, scl: 30, mag: 1, offset: 90}
       ]
     }
   }
@@ -175,7 +175,7 @@ parts: [
   {
     type: RegionPart
     name: endless-wars-voidii-fin2-l
-    x: -5
+    x: -9
     y: 0
     mirror: false
     outline: true
@@ -187,7 +187,7 @@ parts: [
       type: time
       operations: [
         {op: mul, amount: 0}
-        {op: sin, scl: 45, mag: 1, offset: 90}
+        {op: sin, scl: 30, mag: 1, offset: 90}
       ]
     }
   }
