@@ -22,7 +22,7 @@ weapons: [
     y: -2
     mirror: true
     alternate: false
-    reload: 240
+    reload: 210
     shootCone: 30
     rotate: true
     layerOffset: 0.01
@@ -83,7 +83,7 @@ weapons: [
 
   reload: 1
   shootCone: 30
-  aimChangeSpeed: 0.9
+  aimChangeSpeed: 1.5
 
   cooldownTime: 30
   shake: 0
@@ -97,7 +97,7 @@ weapons: [
     damageInterval: 5
 
     lifetime: 20
-    maxRange: 144
+    maxRange: 200
 
     collidesAir: true
     collidesGround: false
