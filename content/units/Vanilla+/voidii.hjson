@@ -1,0 +1,194 @@
+type: hover
+name: "Voidii"
+description: "T2 Hovercraft implemented as a severe upgrade from the ship tree T1 unit Elude. Counts with upgraded weapons with armor piercing, and an anti-air laser weapon."
+health: 1200
+hitSize: 12
+armor: 2
+
+flying: false
+hovering: true
+canDrown: false
+shadowElevation: 0.1
+
+speed: 1.8
+accel: 0.09
+drag: 0.09
+rotateSpeed: 5
+
+weapons: [
+  {
+    name: voidii-blaster
+    x: 5
+    y: -2
+    mirror: true
+    alternate: false
+    reload: 240
+    shootCone: 30
+    rotate: true
+
+    targetAir: false
+    targetGround: true
+
+    shoot: {
+      type: ShootSpread
+      shots: 4
+      spread: 10
+      shotDelay: 8
+    }
+
+    bullet: {
+      type: BasicBulletType
+      speed: 7
+      damage: 13.75
+      lifetime: 30
+
+      width: 7
+      height: 12
+
+      homingPower: 0.19
+      homingDelay: 4
+
+      armorMultiplier: 0.25
+
+      collidesAir: false
+      collidesGround: true
+
+      frontColor: FFFFFF
+      backColor: 7CF4FF
+      hitColor: 7CF4FF
+      trailColor: 7CF4FF
+
+      trailLength: 18
+      trailWidth: 1
+
+      hitEffect: hitBulletColor
+      despawnEffect: hitBulletColor
+    }
+  }
+
+  {
+    name: voidii-laser
+    x: 0
+    y: -4
+    mirror: false
+    rotate: true
+    rotateSpeed: 3
+    reload: 1
+    continuous: true
+    cooldownTime: 30
+
+    targetAir: true
+    targetGround: false
+
+    bullet: {
+      type: ContinuousLaserBulletType
+      damage: 3.75
+      damageInterval: 5
+
+      length: 144
+      lifetime: 16
+      width: 4
+      drawSize: 180
+
+      collidesAir: true
+      collidesGround: false
+
+      status: burning
+      statusDuration: 120
+
+      colors: [
+        FF4D4D
+        FF4D4D
+        FF9999
+        FFFFFF
+      ]
+
+      hitColor: FF4D4D
+      lightColor: FF4D4D
+      lightOpacity: 0.7
+      lightStroke: 25
+    }
+  }
+]
+
+parts: [
+  {
+    type: RegionPart
+    name: endless-wars-voidii-fin1-r
+    x: 5
+    y: -5
+    mirror: false
+    outline: true
+    under: true
+    layerOffset: -0.01
+    moveRot: 10
+    clampProgress: false
+    progress: {
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, scl: 45, mag: 1}
+      ]
+    }
+  }
+
+  {
+    type: RegionPart
+    name: endless-wars-voidii-fin1-l
+    x: -5
+    y: -5
+    mirror: false
+    outline: true
+    under: true
+    layerOffset: -0.01
+    moveRot: -10
+    clampProgress: false
+    progress: {
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, scl: 45, mag: 1}
+      ]
+    }
+  }
+
+  {
+    type: RegionPart
+    name: endless-wars-voidii-fin2-r
+    x: 5
+    y: 0
+    mirror: false
+    outline: true
+    under: true
+    layerOffset: -0.01
+    moveRot: 10
+    clampProgress: false
+    progress: {
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, scl: 45, mag: 1, offset: 90}
+      ]
+    }
+  }
+
+  {
+    type: RegionPart
+    name: endless-wars-voidii-fin2-l
+    x: -5
+    y: 0
+    mirror: false
+    outline: true
+    under: true
+    layerOffset: -0.01
+    moveRot: -10
+    clampProgress: false
+    progress: {
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, scl: 45, mag: 1, offset: 90}
+      ]
+    }
+  }
+]
