@@ -42,7 +42,7 @@ weapons: [
     reload: 300
     mirror: false
     rotateSpeed: 1.6
-    shootY: 11
+    shootY: 29
     recoil: 2
     shake: 1.5
 
