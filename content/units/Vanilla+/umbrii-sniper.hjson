@@ -35,7 +35,7 @@ abilities: [
 ]
 weapons: [
   {
-  name: "umbrii-sniper-weapon"
+    name: "umbrii-sniper-weapon"
     x: 0
     y: 0
     rotate: true
@@ -45,6 +45,10 @@ weapons: [
     shootY: 11
     recoil: 2
     shake: 1.5
+
+    shootSound: shootRipple
+    ejectEffect: casing3Double
+
     shoot: {
       shots: 1
     }
@@ -59,13 +63,17 @@ weapons: [
       pierce: true
       pierceCap: 3
       armorPierce: true
+
+      trailLength: 8
+      trailWidth: 2.5
+
       shootEffect: shootBig
       smokeEffect: shootBigSmoke
       hitEffect: hitBulletBig
       despawnEffect: hitBulletBig
-   }
-   }
-]
+    }
+  }
+  ]
 
     
 parts: [
