@@ -55,12 +55,12 @@ weapons: [
       speed: 4.2
       damage: 35
       lifetime: 60
-      width: 5
-      height: 12
+      width: 4
+      height: 10
       shrinkY: 0
       homingPower: 0
       splashDamage: 70
-      splashDamageRadius: 48
+      splashDamageRadius: 12
       trailLength: 8
       trailWidth: 2.5
       hitEffect: blastExplosion
