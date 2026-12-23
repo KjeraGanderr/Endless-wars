@@ -52,15 +52,15 @@ weapons: [
     }
     bullet: {
       type: MissileBulletType
-      speed: 4.2
+      speed: 5.8
       damage: 35
-      lifetime: 60
+      lifetime: 20
       width: 4
-      height: 10
+      height: 12
       shrinkY: 0
       homingPower: 0
       splashDamage: 70
-      splashDamageRadius: 12
+      splashDamageRadius: 36
       trailLength: 8
       trailWidth: 2.5
       hitEffect: blastExplosion
