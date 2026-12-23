@@ -1,0 +1,38 @@
+name: "Module Retrofit Station"
+description: "Support facility that is able to retrofit suitable units with modular weapons to carry a wide gamma of options."
+details: "Typically, units are not designed to be modular, allowing for hot-swapping of weapons, due to the perceived lack of utility. However, we were able to realize that Specialized units weren't needed to do everything. For this purpose, the T3 units are the best, offering a spacious chassis capable of supporting various configurations, and being cost-effective, while also being able to carry highly destructive weapons."
+type: Reconstructor
+health: 1000
+size: 5
+regionSuffix: "-dark"
+constructTime: 3000
+
+upgrades: [
+  [umbrii-sniper, umbrii-rockets]
+]
+
+consumes: {
+  power: 6
+  liquid: {
+    liquid: nitrogen
+    amount: 0.2
+  }
+  items: {
+    items: [
+      silicon/100
+      tungsten/40
+      oxide/80
+    ]
+  }
+}
+
+category: units
+
+requirements: [
+  thorium/250
+  tungsten/175
+  silicon/150
+  oxide/250
+]
+
+research: support-fabricator
