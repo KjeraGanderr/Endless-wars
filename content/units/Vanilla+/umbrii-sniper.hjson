@@ -12,7 +12,8 @@ drag: 0.02
 speed: 1.3
 rotateSpeed: 2.3
 armor: 6
-hitSize: 10
+faceTarget: false
+hitSize: 30
 itemCapacity: 90
 outlineColor: "32323a"
 shadowElevation: 0.2
@@ -38,7 +39,7 @@ weapons: [
     x: 0
     y: 0
     rotate: true
-    reload: 320
+    reload: 300
     mirror: false
     rotateSpeed: 1.6
     shootY: 11
@@ -51,8 +52,8 @@ weapons: [
     bullet: {
       type: BasicBulletType
       speed: 8
-      damage: 250
-      lifetime: 25
+      damage: 450
+      lifetime: 40
       width: 8
       height: 18
       pierce: true
