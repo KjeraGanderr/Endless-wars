@@ -38,7 +38,7 @@ weapons: [
     y: -2
     mirror: true
     alternate: false
-    reload: 210
+    reload: 180
     shootCone: 30
     rotate: true
     layerOffset: 0.01
@@ -214,28 +214,28 @@ parts: [
     type: HoverPart
     x: 8
     y: 0
-
     color: "ffcccc"
     radius: 6
-    stroke: 5
+    stroke: 1.5
     minStroke: 0.12
     circles: 2
     sides: 4
     phase: 50
+    layerOffset: -0.02
   }
 
   {
     type: HoverPart
     x: -8
     y: 0
-
     color: "ffcccc"
     radius: 6
-    stroke: 5
+    stroke: 1.5
     minStroke: 0.12
     circles: 2
     sides: 4
     phase: 50
+    layerOffset: -0.02
   }
 
   // Rear hover effects
@@ -243,28 +243,28 @@ parts: [
     type: HoverPart
     x: 6
     y: -5
-
     color: "ffcccc"
     radius: 6
-    stroke: 5
+    stroke: 1.5
     minStroke: 0.12
     circles: 2
     sides: 4
     phase: 50
+    layerOffset: -0.02
   }
 
   {
     type: HoverPart
     x: -6
     y: -5
-
     color: "ffcccc"
     radius: 6
-    stroke: 5
+    stroke: 1.5
     minStroke: 0.12
     circles: 2
     sides: 4
     phase: 50
+    layerOffset: -0.02
   }
 
 ]
