@@ -38,7 +38,7 @@ weapons: [
     y: -2
     mirror: true
     alternate: false
-    reload: 180
+    reload: 120
     shootCone: 30
     rotate: true
     layerOffset: 0.01
@@ -109,7 +109,7 @@ weapons: [
   bullet: {
     type: PointLaserBulletType
 
-    damage: 3.75
+    damage: 7
     damageInterval: 5
 
     lifetime: 20
@@ -174,7 +174,7 @@ parts: [
     type: RegionPart
     name: endless-wars-voidii-fin2-r
     x: 6
-    y: -5
+    y: -6
     mirror: false
     outline: true
     under: true
@@ -194,7 +194,7 @@ parts: [
     type: RegionPart
     name: endless-wars-voidii-fin2-l
     x: -6
-    y: -5
+    y: -6
     mirror: false
     outline: true
     under: true
@@ -212,11 +212,11 @@ parts: [
   // Forward hover effects
   {
     type: HoverPart
-    x: 8
+    x: 9
     y: 0
     color: "ffcccc"
     radius: 6
-    stroke: 1.5
+    stroke: 2
     minStroke: 0.12
     circles: 2
     sides: 4
@@ -226,11 +226,11 @@ parts: [
 
   {
     type: HoverPart
-    x: -8
+    x: -9
     y: 0
     color: "ffcccc"
     radius: 6
-    stroke: 1.5
+    stroke: 2
     minStroke: 0.12
     circles: 2
     sides: 4
@@ -245,7 +245,7 @@ parts: [
     y: -5
     color: "ffcccc"
     radius: 6
-    stroke: 1.5
+    stroke: 2
     minStroke: 0.12
     circles: 2
     sides: 4
@@ -259,7 +259,7 @@ parts: [
     y: -5
     color: "ffcccc"
     radius: 6
-    stroke: 1.5
+    stroke: 2
     minStroke: 0.12
     circles: 2
     sides: 4
