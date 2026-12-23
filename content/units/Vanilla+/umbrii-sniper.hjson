@@ -193,4 +193,87 @@ parts: [
       ]
     }
   }
+    // Rear hover effects - Right and Left
+  {
+    type: HoverPart
+    x: 11
+    y: -10
+    color: "ffcccc"
+    radius: 6
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+  {
+    type: HoverPart
+    x: -11
+    y: -10
+    color: "ffcccc"
+    radius: 6
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+
+  // Center hover effects - Right and Left
+  {
+    type: HoverPart
+    x: 12
+    y: 0
+    color: "ffcccc"
+    radius: 6
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+  {
+    type: HoverPart
+    x: -12
+    y: 0
+    color: "ffcccc"
+    radius: 6
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+
+  // Forward hover effects - Right and Left
+  {
+    type: HoverPart
+    x: 11
+    y: 11
+    color: "ffcccc"
+    radius: 6
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+  {
+    type: HoverPart
+    x: -11
+    y: 11
+    color: "ffcccc"
+    radius: 6
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
 ]
