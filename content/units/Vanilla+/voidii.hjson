@@ -1,7 +1,7 @@
 type: hover
 name: "Voidii"
 description: "T2 Hovercraft implemented as a severe upgrade from the ship tree T1 unit Elude. Counts with upgraded weapons with armor piercing, and an anti-air laser weapon."
-health: 1200
+health: 900
 hitSize: 12
 armor: 2
 
@@ -10,12 +10,12 @@ hovering: true
 canDrown: false
 shadowElevation: 0.1
 
-speed: 1.8
+speed: 2.1
 accel: 0.09
 drag: 0.09
 rotateSpeed: 6
 outlineColor: "32323a"
-engineOffset: 5
+engineOffset: 8
 engineSize: 2
 useEngineElevation: false
 abilities: [
