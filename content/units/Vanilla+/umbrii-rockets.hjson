@@ -1,0 +1,285 @@
+type: hover
+health: 3000
+name: "Umbrii (Rocket Configuration)"
+description: "A multi-purpose T3 hovertank with various weapon configurations. Version equipped with multiple rocket launcher system."
+controller: GroundAI
+hovering: true
+canDrown: false
+isEnemy: false
+flying: false
+accel: 0.065
+drag: 0.02
+speed: 1.3
+rotateSpeed: 2.3
+armor: 6
+faceTarget: false
+hitSize: 30
+itemCapacity: 90
+outlineColor: "32323a"
+shadowElevation: 0.2
+engineOffset: 13
+engineSize: 3
+useEngineElevation: false
+abilities: [
+  {
+    type: MoveEffectAbility
+
+    x: 0
+    y: -13
+
+    effect: missileTrailShort
+    interval: 4
+
+    teamColor: true
+  }
+]
+weapons: [
+  {
+    name: "umbrii-rockets-weapon"
+    x: 0
+    y: -5
+    rotate: true
+    reload: 360
+    mirror: false
+    rotateSpeed: 1.6
+    shootY: 4
+    recoil: 2
+    shake: 2.5
+    shootSound: shootMissile
+    shoot: {
+      shots: 6
+      shotDelay: 20
+    }
+    bullet: {
+      type: MissileBulletType
+      speed: 4.2
+      damage: 35
+      lifetime: 60
+      width: 5
+      height: 12
+      shrinkY: 0
+      homingPower: 0
+      splashDamage: 70
+      splashDamageRadius: 48
+      trailLength: 8
+      trailWidth: 2.5
+      hitEffect: blastExplosion
+      despawnEffect: blastExplosion
+      shootEffect: shootBig
+      smokeEffect: shootBigSmoke
+      status: blasted
+    }
+  }
+]
+
+    
+parts: [
+  // Rear fins - Right
+  {
+    type: RegionPart
+    name: "endless-wars-umbrii-fin3-r"
+    mirror: false
+    outline: true
+    under: true
+    layerOffset: -0.01
+    x: 10
+    y: -9
+    moveRot: 10
+    clampProgress: false
+    progress: {
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, scl: 45, mag: 1}
+      ]
+    }
+  }
+
+  // Rear fins - Left
+  {
+    type: RegionPart
+    name: "endless-wars-umbrii-fin3-l"
+    mirror: false
+    outline: true
+    under: true
+    layerOffset: -0.01
+    x: -10
+    y: -9
+    moveRot: -10
+    clampProgress: false
+    progress: {
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, scl: 45, mag: 1}
+      ]
+    }
+  }
+
+  // Center fins - Right
+  {
+    type: RegionPart
+    name: "endless-wars-umbrii-fin2-r"
+    mirror: false
+    outline: true
+    under: true
+    layerOffset: -0.01
+    x: 11
+    y: 0
+    moveRot: 10
+    clampProgress: false
+    progress: {
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, offset: 45, scl: 45, mag: 1}
+      ]
+    }
+  }
+
+  // Center fins - Left
+  {
+    type: RegionPart
+    name: "endless-wars-umbrii-fin2-l"
+    mirror: false
+    outline: true
+    under: true
+    layerOffset: -0.01
+    x: -11
+    y: 0
+    moveRot: -10
+    clampProgress: false
+    progress: {
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, offset: 45, scl: 45, mag: 1}
+      ]
+    }
+  }
+
+  // Forward fins - Right
+  {
+    type: RegionPart
+    name: "endless-wars-umbrii-fin1-r"
+    mirror: false
+    outline: true
+    under: true
+    layerOffset: -0.01
+    x: 10
+    y: 10
+    moveRot: 10
+    clampProgress: false
+    progress: {
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, offset: 90, scl: 45, mag: 1}
+      ]
+    }
+  }
+
+  // Forward fins - Left
+  {
+    type: RegionPart
+    name: "endless-wars-umbrii-fin1-l"
+    mirror: false
+    outline: true
+    under: true
+    layerOffset: -0.01
+    x: -10
+    y: 10
+    moveRot: -10
+    clampProgress: false
+    progress: {
+      type: time
+      operations: [
+        {op: mul, amount: 0}
+        {op: sin, offset: 90, scl: 45, mag: 1}
+      ]
+    }
+  }
+    // Rear hover effects - Right and Left
+  {
+    type: HoverPart
+    x: 13
+    y: -12
+    color: "ffcccc"
+    radius: 10
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+  {
+    type: HoverPart
+    x: -13
+    y: -12
+    color: "ffcccc"
+    radius: 10
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+
+  // Center hover effects - Right and Left
+  {
+    type: HoverPart
+    x: 14
+    y: 0
+    color: "ffcccc"
+    radius: 10
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+  {
+    type: HoverPart
+    x: -14
+    y: 0
+    color: "ffcccc"
+    radius: 10
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+
+  // Forward hover effects - Right and Left
+  {
+    type: HoverPart
+    x: 12
+    y: 13
+    color: "ffcccc"
+    radius: 10
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+  {
+    type: HoverPart
+    x: -12
+    y: 13
+    color: "ffcccc"
+    radius: 10
+    stroke: 2
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+    layerOffset: -0.02
+  }
+]
