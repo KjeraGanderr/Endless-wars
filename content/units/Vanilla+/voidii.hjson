@@ -215,19 +215,13 @@ parts: [
     x: 8
     y: 0
 
-    mirror: false
-    under: true
-    layer: 50
-    layerOffset: -0.02
-
-    radius: 2.5
-    stroke: 1.25
+    color: "ffcccc"
+    radius: 6
+    stroke: 5
     minStroke: 0.12
     circles: 2
     sides: 4
     phase: 50
-
-    color: "ffcccc"
   }
 
   {
@@ -235,19 +229,13 @@ parts: [
     x: -8
     y: 0
 
-    mirror: false
-    under: true
-    layer: 50
-    layerOffset: -0.02
-
-    radius: 2.5
-    stroke: 1.25
+    color: "ffcccc"
+    radius: 6
+    stroke: 5
     minStroke: 0.12
     circles: 2
     sides: 4
     phase: 50
-
-    color: "ffcccc"
   }
 
   // Rear hover effects
@@ -256,19 +244,13 @@ parts: [
     x: 6
     y: -5
 
-    mirror: false
-    under: true
-    layer: 50
-    layerOffset: -0.02
-
-    radius: 2.5
-    stroke: 1.25
+    color: "ffcccc"
+    radius: 6
+    stroke: 5
     minStroke: 0.12
     circles: 2
     sides: 4
     phase: 50
-
-    color: "ffcccc"
   }
 
   {
@@ -276,18 +258,13 @@ parts: [
     x: -6
     y: -5
 
-    mirror: false
-    under: true
-    layer: 50
-    layerOffset: -0.02
-
-    radius: 2.5
-    stroke: 1.25
+    color: "ffcccc"
+    radius: 6
+    stroke: 5
     minStroke: 0.12
     circles: 2
     sides: 4
     phase: 50
-
-    color: "ffcccc"
   }
+
 ]
