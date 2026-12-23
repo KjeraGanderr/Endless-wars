@@ -241,8 +241,8 @@ parts: [
   // Rear hover effects
   {
     type: HoverPart
-    x: 6
-    y: -5
+    x: 7
+    y: -6
     color: "ffcccc"
     radius: 6
     stroke: 2
@@ -255,8 +255,8 @@ parts: [
 
   {
     type: HoverPart
-    x: -6
-    y: -5
+    x: -7
+    y: -6
     color: "ffcccc"
     radius: 6
     stroke: 2
