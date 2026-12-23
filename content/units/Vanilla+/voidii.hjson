@@ -210,78 +210,84 @@ parts: [
     }
   }
   // Forward hover effects
-{
-  type: HoverPart
-  x: 8
-  y: 0
+  {
+    type: HoverPart
+    x: 8
+    y: 0
 
-  mirror: false
-  under: true
-  layerOffset: -0.02
+    mirror: false
+    under: true
+    layer: 50
+    layerOffset: -0.02
 
-  radius: 2.5
-  stroke: 1.25
-  minStroke: 0.12
-  circles: 2
-  sides: 4
-  phase: 50
+    radius: 2.5
+    stroke: 1.25
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
 
-  color: "ffcccc"
-}
-{
-  type: HoverPart
-  x: -8
-  y: 0
+    color: "ffcccc"
+  }
 
-  mirror: false
-  under: true
-  layerOffset: -0.02
+  {
+    type: HoverPart
+    x: -8
+    y: 0
 
-  radius: 2.5
-  stroke: 1.25
-  minStroke: 0.12
-  circles: 2
-  sides: 4
-  phase: 50
+    mirror: false
+    under: true
+    layer: 50
+    layerOffset: -0.02
 
-  color: "ffcccc"
-}
+    radius: 2.5
+    stroke: 1.25
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
 
-// Rear hover effects
-{
-  type: HoverPart
-  x: 6
-  y: -5
+    color: "ffcccc"
+  }
 
-  mirror: false
-  under: true
-  layerOffset: -0.02
+  // Rear hover effects
+  {
+    type: HoverPart
+    x: 6
+    y: -5
 
-  radius: 2.5
-  stroke: 1.25
-  minStroke: 0.12
-  circles: 2
-  sides: 4
-  phase: 50
+    mirror: false
+    under: true
+    layer: 50
+    layerOffset: -0.02
 
-  color: "ffcccc"
-}
-{
-  type: HoverPart
-  x: -6
-  y: -5
+    radius: 2.5
+    stroke: 1.25
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
 
-  mirror: false
-  under: true
-  layerOffset: -0.02
+    color: "ffcccc"
+  }
 
-  radius: 2.5
-  stroke: 1.25
-  minStroke: 0.12
-  circles: 2
-  sides: 4
-  phase: 50
+  {
+    type: HoverPart
+    x: -6
+    y: -5
 
-  color: "ffcccc"
-}
+    mirror: false
+    under: true
+    layer: 50
+    layerOffset: -0.02
+
+    radius: 2.5
+    stroke: 1.25
+    minStroke: 0.12
+    circles: 2
+    sides: 4
+    phase: 50
+
+    color: "ffcccc"
+  }
 ]
