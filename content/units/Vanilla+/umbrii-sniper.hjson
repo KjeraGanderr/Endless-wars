@@ -196,10 +196,10 @@ parts: [
     // Rear hover effects - Right and Left
   {
     type: HoverPart
-    x: 11
-    y: -10
+    x: 13
+    y: -12
     color: "ffcccc"
-    radius: 6
+    radius: 10
     stroke: 2
     minStroke: 0.12
     circles: 2
@@ -209,10 +209,10 @@ parts: [
   }
   {
     type: HoverPart
-    x: -11
-    y: -10
+    x: -13
+    y: -12
     color: "ffcccc"
-    radius: 6
+    radius: 10
     stroke: 2
     minStroke: 0.12
     circles: 2
@@ -224,10 +224,10 @@ parts: [
   // Center hover effects - Right and Left
   {
     type: HoverPart
-    x: 12
+    x: 14
     y: 0
     color: "ffcccc"
-    radius: 6
+    radius: 10
     stroke: 2
     minStroke: 0.12
     circles: 2
@@ -237,10 +237,10 @@ parts: [
   }
   {
     type: HoverPart
-    x: -12
+    x: -14
     y: 0
     color: "ffcccc"
-    radius: 6
+    radius: 10
     stroke: 2
     minStroke: 0.12
     circles: 2
@@ -252,10 +252,10 @@ parts: [
   // Forward hover effects - Right and Left
   {
     type: HoverPart
-    x: 11
-    y: 11
+    x: 12
+    y: 13
     color: "ffcccc"
-    radius: 6
+    radius: 10
     stroke: 2
     minStroke: 0.12
     circles: 2
@@ -265,10 +265,10 @@ parts: [
   }
   {
     type: HoverPart
-    x: -11
-    y: 11
+    x: -12
+    y: 13
     color: "ffcccc"
-    radius: 6
+    radius: 10
     stroke: 2
     minStroke: 0.12
     circles: 2
