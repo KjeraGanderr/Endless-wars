@@ -242,7 +242,7 @@ parts: [
   {
     type: HoverPart
     x: 7
-    y: -6
+    y: -8
     color: "ffcccc"
     radius: 6
     stroke: 2
@@ -256,7 +256,7 @@ parts: [
   {
     type: HoverPart
     x: -7
-    y: -6
+    y: -8
     color: "ffcccc"
     radius: 6
     stroke: 2
