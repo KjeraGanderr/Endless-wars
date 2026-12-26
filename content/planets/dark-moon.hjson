@@ -30,8 +30,24 @@ atmosphereRadIn: 0.02
 atmosphereRadOut: 0.3
 
 mesh: {
-    type: HexMesh
+    type: NoiseMesh
+    seed: 21
     divisions: 6
+
+    radius: 0.9
+
+    octaves: 4
+    persistence: 0.58
+    scale: 2.4
+    mag: 0.075
+
+    color1: "54546D"
+    color2: "3A3A4B"
+
+    colorOct: 3
+    colorPersistence: 0.55
+    colorScale: 2.2
+    colorThreshold: 0.05
 }
 
 cloudMesh: {
