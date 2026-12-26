@@ -44,7 +44,7 @@ weapons: [
     layerOffset: 0.01
     targetAir: false
     targetGround: true
-   
+    shootSound: shootAfflict
     shoot: {
       type: ShootSpread
       shots: 4
@@ -105,7 +105,9 @@ weapons: [
   shake: 0
   recoil: 0
   layerOffset: 0.01
-
+  shootSound: none
+  activeSound: beamLustre
+  activeSoundVolume: 1
   bullet: {
     type: PointLaserBulletType
 
