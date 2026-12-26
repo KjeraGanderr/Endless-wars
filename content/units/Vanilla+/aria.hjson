@@ -20,6 +20,11 @@ mineTier: 2
 mineWalls: true
 mineFloor: false
 mineBeamOffset: 2
+engineSize: 4
+engineOffset: 7
+trailLength: 10
+trailScl: 2
+trailColor: "92FF7E"
 abilities: [
   {
     type: EnergyFieldAbility
