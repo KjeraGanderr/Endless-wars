@@ -9,7 +9,7 @@ flying: true
 
 accel: 0.10
 drag: 0.08
-speed: 2.7
+speed: 3.1
 rotateSpeed: 8.5
 armor: 1
 hitSize: 9
@@ -37,7 +37,7 @@ abilities: [
     status: none
     effectRadius: 6
     sectors: 5
-    rotateSpeed: 10
+    rotateSpeed: 7
     maxTargets: 3
     color: "92ff7e"
   }
