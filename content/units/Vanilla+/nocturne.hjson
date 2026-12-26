@@ -28,8 +28,12 @@ pickupUnits: true
 allowedInPayloads: true
 
 outlineColor: "2d2f39"
-trailLenght: 5
 
+engineSize: 5
+engineOffset: 10
+trailLength: 14
+trailScl: 2
+trailColor: "92FF7E"
 abilities: [
   {
     type: RegenAbility
