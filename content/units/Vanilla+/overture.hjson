@@ -23,9 +23,11 @@ mineFloor: true
 drawBuildBeam: false
 mineBeamOffset: 23
 itemCapacity: 100
-engineOffset: 6
 engineSize: 5
-
+engineOffset: 6
+trailLength: 14
+trailScl: 1
+trailColor: "92FF7E"
 engines: [
   {
     x: 19.5
