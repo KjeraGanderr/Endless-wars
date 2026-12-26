@@ -8,9 +8,9 @@ controller: FlyingAI
 isEnemy: false
 flying: true
 
-accel: 0.15
-drag: 0.15
-speed: 2.8
+accel: 0.07
+drag: 0.07
+speed: 3
 rotateSpeed: 6
 armor: 7
 
