@@ -8,7 +8,7 @@ isEnemy: false
 flying: true
 accel: 0.09
 drag: 0.08
-speed: 2.4
+speed: 2.8
 rotateSpeed: 9
 armor: 0
 hitSize: 7
@@ -20,7 +20,7 @@ mineWalls: true
 mineFloor: false
 mineBeamOffset: 1
 engineSize: 3
-engineOffset: 4
+engineOffset: 5
 trailLength: 8
 trailScl: 1
 trailColor: "92FF7E"
