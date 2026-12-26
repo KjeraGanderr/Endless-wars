@@ -26,7 +26,7 @@ deathSound: explosion
 engineSize: 3
 engineOffset: 6
 trailLength: 13
-trailScl: 10
+trailScl: 1
 trailColor: "4da6ff"
 abilities: [
    {
