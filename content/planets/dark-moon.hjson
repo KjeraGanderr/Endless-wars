@@ -54,12 +54,12 @@ mesh: [
         type: NoiseMesh
         seed: 37
         divisions: 8
-        radius: 0.87
+        radius: 0.85
 
         octaves: 5
         persistence: 0.52
         scale: 2.4
-        mag: 1.15
+        mag: 1.05
 
         color1: "3A3A4B"
         color2: "2C2C37"
