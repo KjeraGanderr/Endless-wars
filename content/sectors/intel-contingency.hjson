@@ -2,11 +2,12 @@ localizedName: "Intel Contingency"
 description: "This sector contains a huge unoperational base, along with an early warning radar station. If brought to operation, we will be able to track the enemy AI's forces back to their origin, not only protecting us against attack waves, but discovering the location of the presumed enemy base."
 planet: dark-moon
 sector: 21
-research: {
+research: [
 parent: version-2
   {
   type: SectorComplete
   preset: version-2
   }
+  ]
 difficulty: 5
 alwaysUnlocked: false
