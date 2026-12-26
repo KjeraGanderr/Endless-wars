@@ -29,26 +29,47 @@ landCloudColor: "82738F"
 atmosphereRadIn: 0.02
 atmosphereRadOut: 0.3
 
-mesh: {
-    type: NoiseMesh
-    seed: 21
-    divisions: 6
+mesh: [
+    {
+        type: NoiseMesh
+        seed: 21
+        divisions: 8
+        radius: 0.9
 
-    radius: 0.9
+        octaves: 4
+        persistence: 0.58
+        scale: 2.4
+        mag: 0.28
 
-    octaves: 4
-    persistence: 0.58
-    scale: 2.4
-    mag: 0.075
+        color1: "54546D"
+        color2: "494957FF"
 
-    color1: "54546D"
-    color2: "3A3A4B"
+        colorOct: 3
+        colorPersistence: 0.55
+        colorScale: 2.2
+        colorThreshold: 0.05
+    }
 
-    colorOct: 3
-    colorPersistence: 0.55
-    colorScale: 2.2
-    colorThreshold: 0.05
-}
+    {
+        type: NoiseMesh
+        seed: 37
+        divisions: 8
+        radius: 0.9
+
+        octaves: 5
+        persistence: 0.55
+        scale: 3.4
+        mag: 0.85
+
+        color1: "3A3A4B"
+        color2: "2C2C37"
+
+        colorOct: 3
+        colorPersistence: 0.55
+        colorScale: 2.8
+        colorThreshold: 0.1
+    }
+]
 
 cloudMesh: {
     type: MultiMesh
