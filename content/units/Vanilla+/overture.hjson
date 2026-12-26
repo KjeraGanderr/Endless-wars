@@ -57,7 +57,7 @@ weapons: [
   shake: 3
   layerOffset: -1
   parentizeEffects: true
-
+  shootSound: shootSmite
   shoot: {
     firstShotDelay: 80
   }
