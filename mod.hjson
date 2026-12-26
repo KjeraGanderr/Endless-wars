@@ -1,9 +1,9 @@
 name: "Endless Wars"
 displayName: "Endless Wars"
 main: "endless.Endless"
-author: "Gander"
-description: "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
-version: "0.9.05"
+author: "Ganderr"
+description: "A mod focused around [purple] mixed tech! [] Currently WIP, this mod puts you in the shoes of Malis after the Erekir defeat to explore and uncover the old ruins of the unnamed world, the Dark Moon! Here, you will be able to rebuild your army, and research a brand new tech tree in the process!"
+version: "0.9.15"
 minGameVersion: 159
 repo: KjeraGanderr/Endless-wars
 dependencies: [ "multicrafter" ]
