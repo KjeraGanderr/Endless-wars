@@ -4,17 +4,17 @@ main: "endless.Endless"
 author: "Ganderr"
 description: 
 '''
-A mod focused around [purple] mixed tech! [] Currently WIP, this mod puts you in the shoes of Malis after the Erekir defeat to explore and uncover the old ruins of the unnamed world, the Dark Moon! 
+A mod focused around [[#a17de5]] mixed tech! [[]] Currently WIP, this mod puts you in the shoes of Malis after the Erekir defeat to explore and uncover the old ruins of the unnamed world, the [[#]]Dark Moon![[]]
 
-The mixed tech part of this mod also rebalances [purple] Serpulo [] contents, like Turrets and Units, to match [yellow] Erekir's! 
+The mixed tech part of this mod also rebalances [[#a17de5]] Serpulo [[]] contents, like Turrets and Units, to match [[#feb380]] Erekir's![[]]
 
 As for the mod parts of the.. mod, it adds brand new stuff, mostly new units and power generation and factories for Erekir! Such as a Naval , Hovercraft and Support tech tree, focused on more or less hard sci-fi, more militaristic tech for aesthetic and lore reasons... What else to write? Plenty of WIP things, but i plan for the mod to include a wide gamma of scenarios and tilesets in such a way that playing the same schematics or thinking in a linear progress way just won't work. To overcome, you must adapt to the maps by using different blocks, variants, or.. your creativity.
 
 
-[red] Please note that this mod is NOT for beginners, certain experience with the base game is required, such as pathfinding knowledge and tech trees. Also note, that this mod's planet, the Dark Moon, unlocks all Erekir and Serpulo tech for it's joint use with the mod's blocks, so if you wish to know the game to it's fullest, it's advised you stay in vanilla first.[]
+[[]#ff8e82]⚠ Please note that this mod is NOT for beginners, certain experience with the base game is required, such as pathfinding knowledge and tech trees. Also note, that this mod's planet, the Dark Moon, unlocks all Erekir and Serpulo tech for it's joint use with the mod's blocks, so if you wish to know the game to it's fullest, it's advised you stay in vanilla first.[[]]
 
 
-[Gray] Also note as a last warning that i, Gander, the mod author, for sections like JavaScript code and HJSON documentation, uses AI. However, for map design, concepts, units, balancing and the mod's art, I've done it all myself. If you don't like AI assisted mods, this is your chance to exit. If you don't mind.. Welcome!
+[[#6e7080]] Also note as a last warning that i, Gander, the mod author, for sections like JavaScript code and HJSON documentation, uses AI. However, for map design, concepts, units, balancing and the mod's art, I've done it all myself. If you don't like AI assisted mods, this is your chance to exit. If you don't mind.. Welcome![[]]
 '''
 subtitle: "Why is my icon W? look around and find out hehehehehehhehehehehehehehehehehe"
 version: "0.9.15"
