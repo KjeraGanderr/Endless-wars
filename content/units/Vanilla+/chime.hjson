@@ -19,9 +19,9 @@ mineTier: 2
 mineWalls: true
 mineFloor: false
 mineBeamOffset: 1
-engineSize: 2.5
-engineOffset: 2
-trailLength: 6
+engineSize: 3
+engineOffset: 4
+trailLength: 8
 trailScl: 1
 trailColor: "92FF7E"
 weapons: [
@@ -63,6 +63,7 @@ weapons: [
         healPercent: 5
         healColor: "92ff7e"
         hitEffect: none
+        despawnEffect: none
       }
     }
   }
