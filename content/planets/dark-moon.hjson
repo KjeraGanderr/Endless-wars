@@ -7,7 +7,7 @@ name: "Dark Moon"
 
 clearSectorOnLose: false
 allowLaunchSchematics: true
-allowLaunchToNumbered: false
+allowLaunchToNumbered: true
 allowLaunchLoadout: false
 allowSectorInvasion: false
 
