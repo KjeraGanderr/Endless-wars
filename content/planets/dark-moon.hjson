@@ -54,7 +54,7 @@ mesh: [
         type: NoiseMesh
         seed: 37
         divisions: 8
-        radius: 0.87
+        radius: 0.86
 
         octaves: 5
         persistence: 0.52
