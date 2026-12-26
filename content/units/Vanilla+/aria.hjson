@@ -37,7 +37,7 @@ abilities: [
     status: none
     effectRadius: 6
     sectors: 5
-    rotateSpeed: 7
+    rotateSpeed: 6
     maxTargets: 3
     color: "92ff7e"
   }
