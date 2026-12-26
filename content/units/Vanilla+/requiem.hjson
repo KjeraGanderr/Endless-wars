@@ -25,9 +25,10 @@ mineFloor: true
 drawBuildBeam: false
 mineBeamOffset: 26
 itemCapacity: 300
-engineOffset: 22
+engineOffset: 24
 engineSize: 8
-trailLenght: 8
+trailLength: 14
+trailScl: 1
 weapons: [
 {
   name: "shockball-launcher"
@@ -43,15 +44,14 @@ weapons: [
   recoil: 1
   shake: 1
   layerOffset: -1
-
+  shootSound: shootScathe
+  shootEffect: sparkShoot
+  smokeEffect: shootBigSmoke
   bullet: {
     type: BasicBulletType
     lifetime: 0
     speed: 0
     damage: 0
-    shootSound: shootScathe
-    shootEffect: sparkShoot
-    smokeEffect: shootBigSmoke
     spawnUnit: shockball
     minWarmup: 0.9
     shootY: 3
