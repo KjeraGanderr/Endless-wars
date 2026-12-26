@@ -54,7 +54,7 @@ weapons: [
       type: MissileBulletType
       speed: 5.8
       damage: 35
-      lifetime: 20
+      lifetime: 50
       width: 4
       height: 12
       shrinkY: 0
