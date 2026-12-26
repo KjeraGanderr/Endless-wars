@@ -58,7 +58,7 @@ mesh: [
     octaves: 6
     persistence: 0.60
     scale: 3.5
-    mag: 0.88
+    mag: 1.03
 
     color1: "3A3A4B"
     color2: "2C2C37"
