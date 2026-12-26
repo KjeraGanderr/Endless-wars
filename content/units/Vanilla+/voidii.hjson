@@ -266,5 +266,5 @@ parts: [
     phase: 50
     layerOffset: -0.02
   }
-
 ]
+research: hovercraft-refabricator
