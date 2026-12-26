@@ -3,7 +3,7 @@ type: payload
 name: "Nocturne"
 description: "A heavy aerial transport unit capable of carrying units and structures."
 
-health: 3400
+health: 3600
 controller: FlyingAI
 isEnemy: false
 flying: true
@@ -23,7 +23,7 @@ mineFloor: true
 mineBeamOffset: 4
 
 
-payloadCapacity: 2304
+payloadCapacity: 1024
 pickupUnits: true
 allowedInPayloads: true
 
