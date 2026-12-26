@@ -40,7 +40,7 @@ mesh: [
         octaves: 4
         persistence: 0.55
         scale: 2.7
-        mag: 0.28
+        mag: 0.29
 
         color1: "54546D"
         color2: "494957FF"
@@ -54,11 +54,11 @@ mesh: [
         type: NoiseMesh
         seed: 37
         divisions: 8
-        radius: 0.85
+        radius: 0.87
 
         octaves: 5
         persistence: 0.52
-        scale: 2.4
+        scale: 2.35
         mag: 1.05
 
         color1: "3A3A4B"
