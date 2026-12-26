@@ -49,16 +49,16 @@ mesh: [
         colorScale: 2.2
         colorThreshold: 0.05
     }
-{
+   {
     type: NoiseMesh
     seed: 37
     divisions: 8
-    radius: 0.82
+    radius: 0.86
 
     octaves: 5
     persistence: 0.45
     scale: 3.4
-    mag: 0.78
+    mag: 0.85
 
     color1: "3A3A4B"
     color2: "2C2C37"
@@ -67,7 +67,7 @@ mesh: [
     colorPersistence: 0.55
     colorScale: 2.8
     colorThreshold: 0.1
-}
+  }
 ]
 
 cloudMesh: {
