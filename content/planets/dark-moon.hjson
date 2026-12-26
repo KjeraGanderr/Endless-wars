@@ -31,6 +31,7 @@ atmosphereRadOut: 0.3
 
 
 mesh: [
+     //Plains and stuffs
     {
         type: NoiseMesh
         seed: 21
@@ -50,11 +51,12 @@ mesh: [
         colorScale: 2.2
         colorThreshold: 0.2
     }
+    // Mountains
     {
         type: NoiseMesh
         seed: 37
         divisions: 8
-        radius: 0.86
+        radius: 0.865
 
         octaves: 5
         persistence: 0.52
