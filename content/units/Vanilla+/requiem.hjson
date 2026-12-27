@@ -58,8 +58,8 @@ weapons: [
 
     spawnUnit: shockball
     minWarmup: 0.9
-    shootY: 3
-    recoil: 0.5
+    shootY: 5
+    recoil: 0
     shake: 0
   }
 
