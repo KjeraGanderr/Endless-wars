@@ -31,7 +31,6 @@ trailLength: 14
 trailScl: 1
 weapons: [
 {
-{
   name: "shockball-launcher"
   x: 0
   y: 25
